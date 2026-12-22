@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Documents | Infinity Creators</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="stylesheet" href="/assets/css/customer-vault.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Infinity Creators home"><img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo"></a>
+    <nav class="main-nav" data-unified-navigation aria-label="Unified main navigation"></nav>
+  </header>
+  <main class="verify-page">
+    <section class="verify-card customer-vault">
+      <p class="eyebrow">Private document vault</p>
+      <h1>My Documents</h1>
+      <p id="documentsStatus" class="form-status" role="status" aria-live="polite"></p>
+      <nav class="customer-tabs" aria-label="Customer account">
+        <a href="/my-wallet">My Wallet</a>
+        <a class="active" href="/documents">Documents</a>
+        <a href="/my-orders">My Orders</a>
+      </nav>
+      <form id="documentSearch" class="customer-search">
+        <label>Search documents<input name="q" type="search" maxlength="100" placeholder="Document title or number"></label>
+        <label>Category<select name="categoryId"><option value="">All categories</option></select></label>
+        <button type="submit">Search</button>
+      </form>
+      <div id="customerDocuments" class="customer-table"></div>
+      <section>
+        <h2>Securely upload a document</h2>
+        <p>Uploads are stored privately and are only available to your account.</p>
+        <form id="documentUpload" class="customer-form">
+          <label>Category<select name="categoryId" required></select></label>
+          <label>Link to an order (optional)<input name="orderId" type="number" min="1"></label>
+          <label>File (PDF, image, Word document or ZIP; up to 10 MB)
+            <input name="file" type="file" accept=".pdf,.png,.jpg,.jpeg,.doc,.docx,.zip" required>
+          </label>
+          <button type="submit">Upload document</button>
+        </form>
+      </section>
+    </section>
+  </main>
+  <script src="/assets/js/unified-experience.js" defer></script>
+  <script src="/assets/js/documents.js" defer></script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

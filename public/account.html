@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipient Account | Infinity Creators</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body>
+  <header class="site-header compact">
+    <a class="brand" href="/"><img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo"></a>
+    <nav class="main-nav" data-unified-navigation aria-label="Unified main navigation"><a href="/">Home</a><a class="active" href="/account">Recipient Account</a></nav>
+  </header>
+  <main class="auth-page">
+    <section id="accountAuth" class="auth-card">
+      <div class="tabs"><button class="active" data-auth-tab="login">Login</button><button data-auth-tab="register">Register</button></div>
+      <form id="recipientLogin">
+        <h1>Recipient login</h1>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Password<input type="password" name="password" required></label>
+        <button type="submit">Login</button>
+      </form>
+      <form id="recipientRegister" hidden>
+        <h1>Create wallet account</h1>
+        <label>Full name<input name="fullName" required></label>
+        <label>Username<input name="username" minlength="3" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Phone<input name="phone"></label>
+        <label>Country<input name="country"></label>
+        <label>City<input name="city"></label>
+        <label>Account type<select name="accountType"><option value="INDIVIDUAL">Individual customer</option><option value="BUSINESS">Business customer</option><option value="ORGANIZATION">Organization</option><option value="STUDENT">Student</option><option value="PARTNER">Partner</option><option value="OTHER">Other</option></select></label>
+        <label>Password (10+ characters)<input type="password" name="password" minlength="10" required></label>
+        <button type="submit">Create Account</button>
+      </form>
+      <p id="authStatus" class="form-status" aria-live="polite"></p>
+    </section>
+    <section id="wallet" class="wallet" hidden></section>
+    <section id="crmCustomerDashboard" class="wallet" hidden>
+      <h2>Customer Registration &amp; CRM</h2>
+      <div id="crmDashboardStats" class="wallet-stats"></div>
+      <h3>Recent Orders</h3>
+      <div id="crmRecentOrders" class="document-table"></div>
+      <h3>Selected Order Workspace</h3>
+      <div id="crmOrderWorkspace" class="admin-panel"></div>
+      <h3>Notifications</h3>
+      <div id="crmNotifications"></div>
+    </section>
+  </main>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/unified-experience.js" defer></script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

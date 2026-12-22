@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request a customer appointment with Infinity Creators.">
+  <title>Appointments | Infinity Creators</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="stylesheet" href="/assets/css/appointments.css">
+  <script src="/assets/js/appointments-i18n.js" defer></script>
+  <script src="/assets/js/appointments.js" defer></script>
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Infinity Creators home"><img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo"></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/" data-i18n="home">Home</a><a href="/appointments" aria-current="page" data-i18n="appointments">Appointments</a><a href="/account" data-i18n="account">My account</a>
+    </nav>
+    <label class="language-picker"><span data-i18n="language">Language</span>
+      <select data-language-selector aria-label="Language"><option value="en">English</option><option value="ur">اردو</option></select>
+    </label>
+  </header>
+  <main class="appointment-page">
+    <header class="appointment-heading">
+      <h1 data-i18n="appointments">Appointments</h1>
+      <p data-i18n="intro">Choose a service and a time that works for you.</p>
+      <p class="translation-note" data-i18n="translationNote">Urdu wording is a preliminary interface translation and has not undergone professional translation review.</p>
+    </header>
+    <section class="appointment-panel" aria-labelledby="slot-search-title">
+      <h2 id="slot-search-title" data-i18n="availableTimes">Available times</h2>
+      <form id="appointmentSearch" class="appointment-form">
+        <label><span data-i18n="service">Service</span>
+          <select id="appointmentService"><option value="" data-i18n="anyService">Any available service</option></select>
+        </label>
+        <label class="note-field"><span data-i18n="note">Note for the team (optional)</span><textarea id="appointmentNote" maxlength="1000"></textarea></label>
+        <button class="primary" type="submit" data-i18n="loadTimes">Find available times</button>
+      </form>
+      <p id="appointmentStatus" class="appointment-status" role="status" aria-live="polite"></p>
+      <div id="appointmentSlots" class="appointment-cards"></div>
+    </section>
+    <section class="appointment-panel" aria-labelledby="my-appointments-title">
+      <h2 id="my-appointments-title" data-i18n="yourAppointments">Your appointments</h2>
+      <p id="bookingStatus" class="appointment-status" role="status" aria-live="polite"></p>
+      <div id="myAppointments" class="appointment-cards"></div>
+    </section>
+  </main>
+  <script src="/assets/js/unified-experience.js" defer></script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

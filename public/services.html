@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse configured creative and business services from Infinity Creators.">
+  <meta name="theme-color" content="#071A36">
+  <title>Creative Services | Infinity Creators</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script src="/assets/js/services.js" defer></script>
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Infinity Creators home">
+      <img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="services-nav" aria-label="Open navigation">Menu</button>
+    <nav id="services-nav" class="main-nav" data-unified-navigation aria-label="Unified main navigation">
+      <a href="/">Home</a><a href="/services" aria-current="page">Services</a>
+      <a href="/portfolio">Portfolio &amp; reviews</a><a href="/account">My account</a>
+    </nav>
+  </header>
+  <main>
+    <section class="creative-hero">
+      <p class="eyebrow">Infinity Creators · Creative &amp; Business Services</p>
+      <h1>Make your next idea real.</h1>
+      <p>Explore services and packages configured by our team. Pricing and availability shown here come from the live service catalogue.</p>
+      <a class="creative-button" href="/service-order">Request a custom quotation</a>
+    </section>
+    <section class="creative-content" aria-labelledby="catalogue-title">
+      <div class="creative-heading">
+        <div><p class="eyebrow">The service catalogue</p><h2 id="catalogue-title">Find your service</h2></div>
+        <a href="/portfolio">View approved reviews <span aria-hidden="true">→</span></a>
+      </div>
+      <form id="serviceFilters" class="creative-filters" role="search">
+        <label>Search services <input id="serviceSearch" type="search" maxlength="100" placeholder="Search configured services"></label>
+        <label>Category <select id="serviceCategory"><option value="">All available categories</option></select></label>
+      </form>
+      <p id="serviceStatus" class="creative-status" role="status" aria-live="polite">Loading services…</p>
+      <div id="serviceGrid" class="creative-grid"></div>
+    </section>
+  </main>
+  <footer class="creative-footer">
+    <div><strong>Infinity Creators</strong><p>Creative services configured from the service catalogue.</p></div>
+    <div><a href="/services">Services</a><a href="/portfolio">Portfolio &amp; reviews</a><a href="/support">Customer support</a></div>
+  </footer>
+  <script src="/assets/js/unified-experience.js" defer></script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

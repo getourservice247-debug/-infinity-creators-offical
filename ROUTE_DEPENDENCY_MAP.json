@@ -1,0 +1,38 @@
+{
+  "modulesInspected": 29,
+  "routeDeclarationCount": 522,
+  "modules": [
+    {
+      "module": "src/ai/routes.js",
+      "declarations": 21
+    },
+    {
+      "module": "src/analytics/routes.js",
+      "declarations": 9
+    },
+    {
+      "module": "src/app.js",
+      "declarations": 356
+    },
+    {
+      "module": "src/appointments/routes.js",
+      "declarations": 12
+    },
+    {
+      "module": "src/creative/routes.js",
+      "declarations": 33
+    },
+    {
+      "module": "src/customer/referral-loyalty-routes.js",
+      "declarations": 19
+    },
+    {
+      "module": "src/customer/routes.js",
+      "declarations": 8
+    },
+    {
+      "module": "src/support/routes.js",
+      "declarations": 64
+    }
+  ]
+}

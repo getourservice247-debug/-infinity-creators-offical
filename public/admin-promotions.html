@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Promotion Administration | Infinity Creators</title><link rel="stylesheet" href="/assets/css/styles.css"><link rel="stylesheet" href="/assets/css/motion-system.css"><link rel="icon" type="image/png" href="/logo/logo.png"></head>
+<body>
+  <header class="site-header"><a class="brand" href="/admin" aria-label="Infinity Creators admin"><img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo"></a><nav class="main-nav" data-unified-navigation></nav></header>
+  <main class="verify-page"><section class="verify-card"><p class="eyebrow">Administration</p><h1>Promotions</h1>
+    <form id="promotionForm">
+      <label>Coupon code <input name="code" maxlength="40" pattern="[A-Za-z0-9_-]{3,40}" required></label>
+      <label>Discount type <select name="discountType"><option value="PERCENT">Percent</option><option value="FIXED">Fixed amount (minor units)</option></select></label>
+      <label>Discount value <input name="discountValue" type="number" min="1" required></label>
+      <label>Minimum amount (minor units) <input name="minimumAmountMinor" type="number" min="0" value="0"></label>
+      <label>Usage limit <input name="usageLimit" type="number" min="1"></label>
+      <label>Per-member limit <input name="perCustomerLimit" type="number" min="1" max="100" value="1"></label>
+      <button type="submit">Create promotion</button>
+    </form>
+    <p id="promotionAdminStatus" role="status" aria-live="polite"></p><div id="promotionList"></div>
+  </section></main>
+  <script src="/assets/js/unified-experience.js" defer></script><script src="/assets/js/admin-promotions.js" defer></script><script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

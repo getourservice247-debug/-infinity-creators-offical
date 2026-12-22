@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unified Dashboard | Infinity Creators</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Infinity Creators home"><img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo"></a>
+    <nav class="main-nav" data-unified-navigation aria-label="Unified main navigation"></nav>
+  </header>
+  <main class="verify-page" data-unified-dashboard>
+    <section class="verify-card">
+      <p class="eyebrow">Unified account</p>
+      <h1>My Infinity Creators Dashboard</h1>
+      <p id="dashboardStatus" class="form-status" role="status"></p>
+      <div id="dashboardRoles" class="wallet-stats"></div>
+      <div id="dashboardActions" class="dashboard-actions"></div>
+      <section class="dashboard-section">
+        <h2>Personalized workspace</h2>
+        <div id="dashboardWidgets" class="dashboard-widgets"></div>
+      </section>
+      <section class="dashboard-section">
+        <h2>Recent activity</h2>
+        <ul id="dashboardActivity" class="dashboard-activity"></ul>
+      </section>
+      <section id="approvalWorkspace" class="admin-panel"></section>
+      <section class="dashboard-section">
+        <h2>Global search</h2>
+        <div class="global-search-controls">
+          <label>Category
+            <select id="globalSearchCategory">
+              <option value="all">All categories</option>
+              <option value="pages">Pages</option>
+              <option value="services">Services</option>
+              <option value="courses">Courses</option>
+              <option value="profiles">Public profiles</option>
+              <option value="verification">Verification records</option>
+              <option value="orders">My orders</option>
+              <option value="projects">My projects</option>
+              <option value="documents">My documents</option>
+              <option value="support">Support tickets</option>
+              <option value="administration">Administrative records</option>
+            </select>
+          </label>
+          <label>Search
+            <input id="globalSearchInput" type="search" autocomplete="off" aria-controls="globalSearchResults" placeholder="Search the platform">
+          </label>
+        </div>
+        <p id="globalSearchStatus" role="status" aria-live="polite"></p>
+        <ul id="globalSearchResults" class="global-search-results" role="listbox"></ul>
+      </section>
+      <section class="dashboard-section">
+        <h2>User preferences</h2>
+        <form id="preferenceForm" class="admin-form">
+          <label>Language<select name="language"><option value="en">English</option><option value="ur">Urdu</option><option value="auto">Auto</option></select></label>
+          <label>Timezone<input name="timezone" value="UTC" required></label>
+          <label>Theme<select name="theme"><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select></label>
+          <label><input type="checkbox" name="emailNotifications"> Email notifications</label>
+          <label><input type="checkbox" name="inAppNotifications"> In-app notifications</label>
+          <label><input type="checkbox" name="smsNotifications"> SMS notifications</label>
+          <label><input type="checkbox" name="whatsappNotifications"> WhatsApp notifications</label>
+          <label><input type="checkbox" name="publicProfile"> Public profile</label>
+          <button class="full" type="submit">Save preferences</button>
+          <p id="preferenceStatus" class="form-status full" role="status"></p>
+        </form>
+      </section>
+    </section>
+  </main>
+  <script src="/assets/js/unified-experience.js" defer></script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

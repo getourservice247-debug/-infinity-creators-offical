@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Student Dashboard | Academy</title><link rel="stylesheet" href="../../shared/css/global.css">  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body data-site-root="../.."><header data-ic-header></header><main class="ic-content">
+<p class="ic-eyebrow">Student workspace</p><h1>Student dashboard</h1><p id="studentDashboardStatus" class="ic-status" role="status" aria-live="polite">Checking recipient account…</p>
+<div id="studentEnrollments" class="ic-grid"></div>
+<div id="studentLearningSummary" class="ic-grid"></div>
+<section id="studentAssignmentsSection" aria-labelledby="studentAssignmentsTitle">
+<h2 id="studentAssignmentsTitle">Assignments &amp; Results</h2>
+<div id="studentAssignmentFilters" class="ic-filter-row">
+  <button type="button" data-assignment-filter="ALL" class="active">All</button>
+  <button type="button" data-assignment-filter="PENDING">Pending</button>
+  <button type="button" data-assignment-filter="SUBMITTED">Submitted</button>
+  <button type="button" data-assignment-filter="GRADED">Graded</button>
+  <button type="button" data-assignment-filter="OVERDUE">Overdue</button>
+</div>
+<div id="studentAssignments" class="ic-grid"></div>
+</section>
+<section id="studentMasterSections">
+  <h2>Examinations &amp; Certificates</h2>
+  <p>Eligible certificates are free to view, download and verify.</p>
+  <div class="ic-grid">
+    <article class="ic-card"><h3>Examinations</h3><div id="studentExams"><p>Loading examinations…</p></div></article>
+  </div>
+  <section aria-labelledby="studentCourseCertificatesTitle"><h3 id="studentCourseCertificatesTitle">Individual Course Certificates</h3><div id="studentCourseCertificates" class="ic-grid"><p>Loading certificates…</p></div></section>
+  <section aria-labelledby="studentProgrammeCertificatesTitle"><h3 id="studentProgrammeCertificatesTitle">Final Academy Certificates</h3><div id="studentProgrammeProgress"></div><div id="studentProgrammeCertificates" class="ic-grid"><p>Loading programme progress…</p></div></section>
+</section>
+</main><footer data-ic-footer></footer><script src="../../shared/js/common.js"></script>
+<script src="/assets/js/student-dashboard.js" defer></script>
+<script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

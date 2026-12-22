@@ -1,0 +1,26 @@
+.appointment-page{width:min(1040px,94%);margin:38px auto 80px}
+.appointment-heading{margin-bottom:24px}
+.appointment-heading h1{margin-bottom:8px}
+.appointment-heading p{color:var(--muted);line-height:1.6}
+.translation-note{font-size:.875rem}
+.language-picker{display:flex;align-items:center;gap:8px;font-size:.875rem;font-weight:700}
+.language-picker select,.appointment-form input,.appointment-form select,.appointment-form textarea{padding:10px;border:1px solid var(--line);border-radius:7px;background:white;color:var(--ink);font:inherit}
+.appointment-panel{margin:18px 0;padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.appointment-panel h2{margin-top:0}
+.appointment-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:14px}
+.appointment-form label{display:grid;gap:6px;font-weight:700}
+.appointment-form .note-field{grid-column:1/-1}
+.appointment-form textarea{min-height:74px;resize:vertical}
+.appointment-form button{min-height:42px}
+.appointment-status{min-height:1.5em;color:var(--muted)}
+.appointment-cards{display:grid;gap:12px;margin-top:12px}
+.appointment-card{background:white;border:1px solid var(--line);border-radius:9px;padding:16px}
+.appointment-card h3{margin:0 0 8px}
+.appointment-card p{margin:6px 0;line-height:1.5}
+.appointment-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.appointment-actions select,.appointment-actions input{padding:8px;border:1px solid var(--line);border-radius:6px}
+.appointment-actions button,.appointment-form button{cursor:pointer}
+.appointment-page[dir=rtl],html[dir=rtl] .appointment-page{ text-align:right }
+html[dir=rtl] .appointment-card{border-right:4px solid var(--royal)}
+html[dir=rtl] .appointment-form button{justify-self:start}
+@media(max-width:680px){.appointment-form{grid-template-columns:1fr}.appointment-form .note-field{grid-column:auto}.appointment-panel{padding:16px}.language-picker{font-size:0}.language-picker select{font-size:14px}}

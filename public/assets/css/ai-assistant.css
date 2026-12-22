@@ -1,0 +1,51 @@
+.ic-ai-page{width:min(1040px,calc(100% - 32px));margin:36px auto 64px}
+.ic-ai-page-intro,.ic-ai-privacy-note{max-width:760px;color:#526174}
+.ic-ai-privacy-note{margin-top:16px;font-size:.92rem}
+.ic-ai-widget-button{position:fixed;z-index:9998;right:22px;bottom:22px;display:flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:13px 18px;background:linear-gradient(115deg,#1769e0,#7555df);color:#fff;font:700 15px/1.2 inherit;box-shadow:0 12px 36px #07182f55;cursor:pointer}
+.ic-ai-widget-button:focus-visible,.ic-ai-panel button:focus-visible,.ic-ai-page button:focus-visible,.ic-ai-panel select:focus-visible,.ic-ai-panel textarea:focus-visible{outline:3px solid #d4b66b;outline-offset:2px}
+.ic-ai-panel{position:fixed;z-index:9999;right:22px;bottom:82px;width:min(430px,calc(100vw - 28px));height:min(680px,calc(100dvh - 112px));display:grid;grid-template-rows:auto auto auto minmax(0,1fr) auto auto auto;background:#fff;color:#13233b;border:1px solid #d8e1ef;border-radius:18px;box-shadow:0 22px 70px #07182f44;overflow:hidden;font:14px/1.45 "Segoe UI",Arial,sans-serif}
+.ic-ai-page .ic-ai-panel{position:relative;right:auto;bottom:auto;width:100%;height:min(720px,72vh);min-height:480px;max-width:980px;margin:24px auto;border-radius:16px}
+.ic-ai-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#091b36;color:#fff}
+.ic-ai-header h2{margin:0;font-size:16px}
+.ic-ai-header p{margin:3px 0 0;color:#cbd6e8;font-size:12px}
+.ic-ai-header-actions{display:flex;gap:6px}
+.ic-ai-header button,.ic-ai-toolbar button,.ic-ai-toolbar select,.ic-ai-suggestions button,.ic-ai-support-button{min-height:36px;padding:7px 10px;border:1px solid #d5deeb;border-radius:8px;background:#fff;color:#173154;font:inherit;cursor:pointer}
+.ic-ai-header button{border-color:#ffffff55;background:#ffffff14;color:#fff}
+.ic-ai-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:7px;padding:9px 12px;border-bottom:1px solid #e3eaf3;background:#f8faff}
+.ic-ai-toolbar select{min-width:0}
+.ic-ai-language-note{margin:0;padding:5px 12px;color:#627187;font-size:11px}
+.ic-ai-messages{min-height:0;overflow:auto;padding:16px;scroll-behavior:smooth}
+.ic-ai-empty{max-width:620px;margin:22px auto;color:#526174;text-align:center}
+.ic-ai-empty h3{margin:0 0 8px;color:#13233b;font-size:18px}
+.ic-ai-message{max-width:92%;margin:12px 0;padding:11px 13px;border-radius:13px;overflow-wrap:anywhere;white-space:normal}
+.ic-ai-message.user{margin-left:auto;background:#e8f0ff;color:#122b52;border-bottom-right-radius:4px}
+.ic-ai-message.assistant{margin-right:auto;background:#f1f4f8;color:#182a44;border-bottom-left-radius:4px}
+.ic-ai-message p{margin:0 0 7px}
+.ic-ai-message p:last-child{margin-bottom:0}
+.ic-ai-message pre{position:relative;margin:10px 0;padding:12px 46px 12px 12px;overflow:auto;border-radius:8px;background:#08172c;color:#f5f7fb;white-space:pre}
+.ic-ai-message pre code{font:12px/1.55 Consolas,monospace}
+.ic-ai-copy-code{position:absolute;top:6px;right:6px;border:1px solid #ffffff3b;border-radius:5px;padding:4px 7px;background:#1a3358;color:#fff;cursor:pointer;font-size:11px}
+.ic-ai-message code:not(pre code){padding:1px 4px;border-radius:4px;background:#e1e8f2;font:12px Consolas,monospace}
+.ic-ai-message-meta{display:flex;align-items:center;gap:10px;margin-top:8px;color:#627187;font-size:11px}
+.ic-ai-message-meta button{border:0;background:transparent;color:#275bb1;cursor:pointer;font:inherit;text-decoration:underline}
+.ic-ai-sources{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ic-ai-sources a{padding:4px 7px;border-radius:999px;background:#e3eafa;color:#244b8d;font-size:11px;text-decoration:none}
+.ic-ai-suggestions{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin-top:14px}
+.ic-ai-suggestions button{font-size:12px}
+.ic-ai-status{min-height:22px;padding:3px 14px;color:#526174;font-size:12px}
+.ic-ai-status[data-error="true"]{color:#a12727}
+.ic-ai-compose{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:10px 12px 12px;border-top:1px solid #e3eaf3;background:#fff}
+.ic-ai-compose textarea{min-height:46px;max-height:150px;resize:vertical;padding:10px;border:1px solid #ccd7e6;border-radius:9px;font:inherit}
+.ic-ai-compose-actions{display:flex;flex-direction:column;gap:6px}
+.ic-ai-compose button{min-width:76px;min-height:38px;border:0;border-radius:8px;background:#1769e0;color:#fff;font:700 12px/1.2 inherit;cursor:pointer}
+.ic-ai-compose button[data-stop]{background:#8c2630}
+.ic-ai-compose button:disabled{opacity:.55;cursor:wait}
+.ic-ai-support-button{display:block;margin:0 12px 10px;color:#254d89}
+.ic-ai-typing{display:flex;align-items:center;gap:8px;padding:10px;color:#526174;font-size:12px}
+.ic-ai-typing::before{content:"";width:7px;height:7px;border-radius:50%;background:#7555df;box-shadow:11px 0 #7555df,22px 0 #7555df;animation:icAiPulse 1s infinite alternate;margin-right:20px}
+.ic-ai-runtime-offline{color:#9e2b2b}
+.ic-ai-panel[hidden],.ic-ai-widget-button[hidden]{display:none}
+@keyframes icAiPulse{to{opacity:.25}}
+@media(prefers-color-scheme:dark){.ic-ai-panel{background:#101a2a;color:#e6edf7;border-color:#33425b}.ic-ai-toolbar,.ic-ai-compose{background:#131f32;border-color:#33425b}.ic-ai-header{background:#081329}.ic-ai-message.assistant{background:#202d42;color:#e6edf7}.ic-ai-message.user{background:#1b3d70;color:#f4f7fc}.ic-ai-message code:not(pre code){background:#35445d;color:#fff}.ic-ai-empty,.ic-ai-status,.ic-ai-language-note{color:#b4c1d5}.ic-ai-empty h3{color:#f4f7fc}.ic-ai-compose textarea{background:#0d1728;color:#f4f7fc;border-color:#42516a}.ic-ai-header button,.ic-ai-toolbar button,.ic-ai-toolbar select,.ic-ai-suggestions button,.ic-ai-support-button{background:#1c2a40;color:#e6edf7;border-color:#42516a}.ic-ai-sources a{background:#253a5a;color:#d9e7ff}}
+@media(max-width:600px){.ic-ai-widget-button{right:14px;bottom:14px;padding:12px 14px}.ic-ai-panel{right:8px;bottom:68px;width:calc(100vw - 16px);height:min(690px,calc(100dvh - 78px));border-radius:14px}.ic-ai-page .ic-ai-panel{height:calc(100dvh - 220px);min-height:420px;margin:18px auto}.ic-ai-toolbar{grid-template-columns:minmax(0,1fr) auto}.ic-ai-toolbar select{grid-column:1/-1;grid-row:2}.ic-ai-messages{padding:12px}.ic-ai-message{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.ic-ai-messages{scroll-behavior:auto}.ic-ai-typing::before{animation:none}}

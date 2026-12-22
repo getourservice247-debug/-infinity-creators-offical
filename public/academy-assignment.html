@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignment | Infinity Creators Academy</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body class="learning-body">
+  <main class="learning-shell">
+    <aside class="learning-sidebar">
+      <a class="learning-back" href="/INFINITY-CREATORS/divisions/academy/student-dashboard.html">&larr; Student dashboard</a>
+      <p class="learning-eyebrow">Course assignment</p>
+      <h1 id="assignmentTitle">Loading assignment…</h1>
+      <p id="assignmentCourse" class="learning-course-description"></p>
+      <p id="assignmentDeadline"></p>
+      <p id="assignmentStatus"></p>
+    </aside>
+    <section class="learning-content">
+      <p id="assignmentStatusMessage" class="learning-status" role="status" aria-live="polite"></p>
+      <article id="assignmentDetails" class="learning-lesson"></article>
+      <form id="assignmentForm" class="admin-panel admin-form" enctype="multipart/form-data">
+        <label class="full">Text response<textarea name="responseText" rows="10" placeholder="Write your submission response"></textarea></label>
+        <label class="full">Submission comments<textarea name="comment" rows="4"></textarea></label>
+        <label class="full">Attachments (PDF, DOC, DOCX, PNG, JPG, JPEG or ZIP)<input type="file" name="files" multiple></label>
+        <button class="full primary" type="submit">Submit Final Work</button>
+      </form>
+      <section id="submissionHistory" class="learning-lesson"></section>
+    </section>
+  </main>
+  <script src="/assets/js/academy-assignment-page.js" defer></script>
+  <script type="text/plain" data-inline-disabled>
+  (async function(){
+    const id = decodeURIComponent(location.pathname.split('/').pop());
+    let csrfToken='';
+    const status = document.getElementById('assignmentStatusMessage');
+    function escapeHtml(value){return String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'})[char]);}
+    async function jsonFetch(url,options={}){const response=await fetch(url,options);const body=await response.json();if(!response.ok)throw new Error(body.error||'Unable to complete request');return body;}
+    try{
+      const csrf=await jsonFetch('/api/auth/csrf');csrfToken=csrf.csrfToken;
+      const data=await jsonFetch(`/api/recipient/academy/assignments/${encodeURIComponent(id)}`);
+      document.getElementById('assignmentTitle').textContent=data.assignment.title;
+      document.getElementById('assignmentCourse').textContent=data.assignment.course_title+(data.assignment.instructor_name?' · '+data.assignment.instructor_name:'');
+      document.getElementById('assignmentDeadline').textContent=data.deadline?'Deadline: '+new Date(data.deadline).toLocaleString():'No deadline';
+      document.getElementById('assignmentStatus').textContent=`Maximum: ${data.assignment.max_score} · Passing: ${data.assignment.passing_marks}`;
+      document.getElementById('assignmentDetails').innerHTML=`<p>${escapeHtml(data.assignment.description||data.assignment.instructions)}</p><h2>Instructions</h2><p>${escapeHtml(data.assignment.instructions).replace(/\n/g,'<br>')}</p>`;
+      document.getElementById('submissionHistory').innerHTML=data.submissions.length?`<h2>Submission History</h2>${data.submissions.map((submission,index)=>`
+        <article class="admin-panel"><h3>Version ${submission.attempt_number}</h3>
+        <p>Status: ${escapeHtml(submission.status)} · Submitted: ${escapeHtml(submission.submitted_at)}</p>
+        ${submission.response_text?`<p>${escapeHtml(submission.response_text)}</p>`:''}
+        ${submission.files?.length?`<p><strong>Attachments:</strong> ${submission.files.map(file=>`<a href="${escapeHtml(file.downloadUrl)}" target="_blank" rel="noopener">${escapeHtml(file.original_filename)}</a>`).join(', ')}</p>`:''}
+        ${submission.grading_status==='PUBLISHED'?`<p><strong>Grade:</strong> ${submission.obtained_marks}/${submission.maximum_marks} (${submission.percentage.toFixed(1)}%) · ${escapeHtml(submission.letter_grade)} · ${escapeHtml(submission.pass_status)}</p><p><strong>Feedback:</strong> ${escapeHtml(submission.feedback||'-')}</p>`:''}
+        </article>`).join(''):'<h2>Submission History</h2><p>No submissions yet.</p>';
+    }catch(error){status.textContent=error.message;}
+    document.getElementById('assignmentForm').addEventListener('submit',async event=>{
+      event.preventDefault();
+      try{
+        const form=new FormData(event.currentTarget);
+        form.set('submitFinal','true');
+        await jsonFetch(`/api/recipient/academy/assignments/${encodeURIComponent(id)}/submissions`,{method:'POST',headers:{'X-CSRF-Token':csrfToken},body:form});
+        status.textContent='Submission successful.';
+        location.reload();
+      }catch(error){status.textContent=error.message;}
+    });
+  })();
+  </script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Support | Infinity Creators</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <style>
+    .support-stack{display:grid;gap:20px;min-width:0}
+    .support-stack>*{min-width:0}
+    .support-card{width:100%;max-width:100%;padding:clamp(16px,4vw,38px)}
+    .support-scroll{min-width:0;max-width:100%;overflow-x:auto}
+    .support-message{padding:12px;border:1px solid #dfe7f1;border-radius:10px;margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+    .support-message.internal{border-color:#e7ad48;background:#fff9e9}
+    .support-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+    .support-detail{margin-top:16px}
+    .support-status{min-height:1.5em}
+    .support-small{font-size:.9em;color:#526174}
+    @media(max-width:640px){.verify-page{margin:24px auto;padding:0 12px}.support-stack{gap:14px}.support-scroll table{min-width:620px}}
+  </style>
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo"></a>
+    <nav class="main-nav" data-unified-navigation aria-label="Unified main navigation"></nav>
+  </header>
+  <main class="verify-page">
+    <section class="verify-card support-card">
+      <p class="eyebrow">Customer Support</p>
+      <h1>Support Center</h1>
+      <p id="supportStatus" class="form-status support-status" role="status" aria-live="polite"></p>
+      <div class="support-stack">
+        <form id="supportTicketForm" class="admin-panel admin-form">
+          <h2>Create a support ticket</h2>
+          <input type="hidden" name="aiDraftId">
+          <label class="full">Subject<input name="subject" maxlength="200" required></label>
+          <label>Category<select name="category" required></select></label>
+          <label>Priority<select name="priority" required></select></label>
+          <label>Related order<select name="relatedOrderId"><option value="">None</option></select></label>
+          <label>Related course<select name="relatedCourseId"><option value="">None</option></select></label>
+          <label>Related invoice<select name="relatedInvoiceId"><option value="">None</option></select></label>
+          <label>Related payment<select name="relatedPaymentId"><option value="">None</option></select></label>
+          <label>Verification record<select name="relatedDocumentId"><option value="">None</option></select></label>
+          <label class="full">Description<textarea name="description" rows="7" maxlength="20000" required></textarea></label>
+          <label class="full">Attachments (PDF, DOC, DOCX, PNG, JPEG, ZIP or TXT; up to 10 MB each)
+            <input type="file" name="attachments" multiple accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.zip,.txt">
+          </label>
+          <label id="aiDraftConfirmation" class="full" hidden>
+            <input type="checkbox" name="aiSummaryConfirmed" value="true">
+            I reviewed and edited the AI-assisted summary and want to submit this support ticket.
+          </label>
+          <button class="full primary" type="submit">Create Ticket</button>
+        </form>
+
+        <section class="admin-panel">
+          <h2>My Tickets</h2>
+          <label>Search tickets<input id="ticketSearch" type="search" maxlength="100" placeholder="Reference or subject"></label>
+          <div id="supportTickets" class="support-scroll" aria-live="polite"></div>
+          <div id="ticketDetail" class="support-detail"></div>
+        </section>
+
+        <form id="complaintForm" class="admin-panel admin-form" enctype="multipart/form-data">
+          <h2>Submit a Complaint</h2>
+          <label>Category<select name="category" required></select></label>
+          <label>Severity<select name="severity"><option>LOW</option><option selected>NORMAL</option><option>HIGH</option><option>CRITICAL</option></select></label>
+          <label class="full">Related ticket (optional)<select name="ticketId"><option value="">None</option></select></label>
+          <label class="full">Description<textarea name="description" rows="6" minlength="10" maxlength="20000" required></textarea></label>
+          <label class="full">Evidence (PDF, DOC, DOCX, PNG, JPEG, ZIP or TXT; up to 10 MB each)
+            <input type="file" name="evidence" multiple accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.zip,.txt">
+          </label>
+          <label>Confidential<select name="confidential"><option value="true" selected>Yes</option><option value="false">No</option></select></label>
+          <button class="full primary" type="submit">Submit Complaint</button>
+        </form>
+
+        <section class="admin-panel">
+          <h2>My Complaints</h2>
+          <div id="complaints" class="support-scroll" aria-live="polite"></div>
+          <div id="complaintDetail" class="support-detail"></div>
+        </section>
+
+        <form id="supportPreferences" class="admin-panel admin-form">
+          <h2>In-app notification preferences</h2>
+          <label><input type="checkbox" name="ticketsEnabled"> Ticket updates</label>
+          <label><input type="checkbox" name="complaintsEnabled"> Complaint updates</label>
+          <label><input type="checkbox" name="assignmentsEnabled"> Assignment notices</label>
+          <button class="full" type="submit">Save preferences</button>
+          <p class="support-small">Email, SMS, WhatsApp and real-time notifications are not configured.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="/assets/js/support.js" defer></script>
+  <script src="/assets/js/unified-experience.js" defer></script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

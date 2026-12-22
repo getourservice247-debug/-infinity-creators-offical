@@ -1,0 +1,34 @@
+{
+  "status": "IN_PROGRESS",
+  "migratedModules": [
+    "src/db/postgres/adapter.js",
+    "src/db/postgres/placeholder-translation.js",
+    "src/db/postgres/sqlite-sql-converter.js",
+    "src/appointments/routes.js",
+    "src/customer/routes.js",
+    "src/analytics/routes.js",
+    "src/customer/referral-loyalty-routes.js",
+    "src/support/routes.js",
+    "src/support/sla.js",
+    "src/ai/routes.js",
+    "src/ai/service.js",
+    "src/creative/routes.js",
+    "src/app.js central auth/profile/public-verification/workspace/admin-dashboard/admin-analytics/admin-recipient batch"
+  ],
+  "remainingSqliteModules": [
+    "src/app.js (SQLite development fallbacks only)",
+    "src/db/database.js"
+  ],
+  "actualPostgresServerVerified": false,
+  "syntheticPgliteVerified": true,
+  "centralAppInventory": {
+    "httpRouteDeclarations": 342,
+    "expressMatchCalls": 356,
+    "remainingDbPrepareCalls": 59,
+    "remainingDbExecCalls": 3,
+    "remainingDirectDbCalls": 62,
+    "unguardedProductionActiveCalls": 0,
+    "genericConnectionPrepareFallbacks": 5
+  },
+  "notes": "Central PostgreSQL branches and explicit SQLite fallbacks are present across migrated modules. Current src/app.js inventory has 59 direct db.prepare calls and 3 direct db.exec calls, all classified as explicit SQLite compatibility paths, with no identified unguarded production-active synchronous call. Five generic connection.prepare fallbacks are classified separately. Real PostgreSQL server verification remains blocked by missing authorization and TEST_DATABASE_URL."
+}

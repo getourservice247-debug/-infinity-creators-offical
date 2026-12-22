@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Manage customer appointment staff, schedules and bookings.">
+  <title>Appointment administration | Infinity Creators</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="stylesheet" href="/assets/css/appointments.css">
+  <script src="/assets/js/appointments-i18n.js" defer></script>
+  <script src="/assets/js/appointments-admin.js" defer></script>
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Infinity Creators home"><img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo"></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="/" data-i18n="home">Home</a><a href="/appointments" data-i18n="appointments">Appointments</a></nav>
+    <label class="language-picker"><span data-i18n="language">Language</span>
+      <select data-language-selector aria-label="Language"><option value="en">English</option><option value="ur">اردو</option></select>
+    </label>
+  </header>
+  <main class="appointment-page">
+    <header class="appointment-heading">
+      <h1 data-i18n="admin">Appointment administration</h1>
+      <p data-i18n="adminIntro">Manage appointment staff, schedules, availability, and booking status.</p>
+      <p class="translation-note" data-i18n="translationNote">Urdu wording is a preliminary interface translation and has not undergone professional translation review.</p>
+    </header>
+    <p id="adminStatus" class="appointment-status" role="status" aria-live="polite"></p>
+    <div id="adminWorkspace" hidden>
+      <section class="appointment-panel" aria-labelledby="staff-title">
+        <h2 id="staff-title" data-i18n="addStaff">Add appointment staff</h2>
+        <form id="staffForm" class="appointment-form">
+          <label><span data-i18n="employee">Organization employee</span><select id="employeeSelect" required></select></label>
+          <button class="primary" type="submit" data-i18n="add">Add</button>
+        </form>
+      </section>
+      <section class="appointment-panel" aria-labelledby="schedule-title">
+        <h2 id="schedule-title" data-i18n="schedule">Create a weekly schedule</h2>
+        <form id="scheduleForm" class="appointment-form">
+          <label><span data-i18n="staff">Staff</span><select id="scheduleStaff" required></select></label>
+          <label><span data-i18n="weekday">Day of week</span><select id="scheduleWeekday">
+            <option value="0" data-i18n="sunday">Sunday</option><option value="1" data-i18n="monday">Monday</option>
+            <option value="2" data-i18n="tuesday">Tuesday</option><option value="3" data-i18n="wednesday">Wednesday</option>
+            <option value="4" data-i18n="thursday">Thursday</option><option value="5" data-i18n="friday">Friday</option>
+            <option value="6" data-i18n="saturday">Saturday</option>
+          </select></label>
+          <label><span data-i18n="startTime">Start time</span><input id="scheduleStart" type="time" required></label>
+          <label><span data-i18n="endTime">End time</span><input id="scheduleEnd" type="time" required></label>
+          <label><span data-i18n="timezone">IANA timezone</span><input id="scheduleTimezone" type="text" value="Asia/Karachi" autocomplete="off" required></label>
+          <label><span data-i18n="effectiveFrom">Effective from</span><input id="scheduleFrom" type="date" required></label>
+          <label><span data-i18n="effectiveTo">Effective to (optional)</span><input id="scheduleTo" type="date"></label>
+          <button class="primary" type="submit" data-i18n="saveSchedule">Save schedule</button>
+        </form>
+      </section>
+      <section class="appointment-panel" aria-labelledby="slot-title">
+        <h2 id="slot-title" data-i18n="createSlot">Add available slot</h2>
+        <form id="slotForm" class="appointment-form">
+          <label><span data-i18n="staff">Staff</span><select id="slotStaff" required></select></label>
+          <label><span data-i18n="slotService">Service (optional)</span><select id="slotService"></select></label>
+          <label><span data-i18n="startDateTime">Start date and time</span><input id="slotStart" type="datetime-local" required></label>
+          <label><span data-i18n="endDateTime">End date and time</span><input id="slotEnd" type="datetime-local" required></label>
+          <label><span data-i18n="timezone">IANA timezone</span><input id="slotTimezone" type="text" value="Asia/Karachi" autocomplete="off" required></label>
+          <button class="primary" type="submit" data-i18n="saveSlot">Add slot</button>
+        </form>
+      </section>
+      <section class="appointment-panel" aria-labelledby="booking-list-title">
+        <h2 id="booking-list-title" data-i18n="bookings">Bookings</h2>
+        <div id="adminBookings" class="appointment-cards"></div>
+      </section>
+    </div>
+  </main>
+  <script src="/assets/js/unified-experience.js" defer></script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

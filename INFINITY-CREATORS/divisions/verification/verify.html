@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Verify Document | Infinity Creators</title><link rel="stylesheet" href="../../shared/css/global.css">  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body data-site-root="../.."><header data-ic-header></header><main class="ic-content">
+<p class="ic-eyebrow">Document verification</p><h1>Verify using a credential ID</h1><p>Only the server-backed verification API should be treated as an official database check.</p>
+<form id="verifyForm" class="ic-card" method="post" action="/api/verify"><label for="identifier">Credential ID or verification code</label><input id="identifier" name="identifier" required autocomplete="off" style="margin:10px 0;padding:12px;border-radius:8px;border:1px solid var(--line);background:#090f1c;color:#fff"><button class="ic-button primary" type="submit">Verify Document</button></form>
+<p id="verifyStatus" class="ic-status" role="status" aria-live="polite"></p><div id="verifyResult"></div>
+</main><footer data-ic-footer></footer>
+<script src="../../shared/js/common.js"></script>
+<script src="./verify.js" defer></script>
+<script type="text/plain" data-inline-disabled>
+(function(){const form=document.getElementById('verifyForm');form.addEventListener('submit',async event=>{event.preventEvent?.();event.preventDefault();const identifier=document.getElementById('identifier').value.trim();const status=document.getElementById('verifyStatus');const result=document.getElementById('verifyResult');status.textContent='Checking official records…';try{const response=await fetch('/api/verify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({identifier})});const body=await response.json();status.textContent=body.status||'No result';result.textContent=body.message||'';}catch(error){status.textContent='The verification service is unavailable.';result.textContent='Start the Node server and try again.';}});})();
+</script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

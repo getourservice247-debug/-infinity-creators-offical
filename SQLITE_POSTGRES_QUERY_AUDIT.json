@@ -1,0 +1,7648 @@
+{
+  "liveDataRead": false,
+  "occurrenceCount": 1526,
+  "occurrenceCountsByKind": {
+    "date/datetime": 796,
+    "SQLite RETURNING use": 3,
+    "FTS MATCH": 4,
+    "placeholder LIMIT": 56,
+    "INSERT OR IGNORE/REPLACE": 46,
+    "PRAGMA": 71,
+    "COLLATE NOCASE": 35,
+    "strftime": 278,
+    "AUTOINCREMENT": 229,
+    "julianday": 8
+  },
+  "occurrences": [
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 116,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 120,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 130,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 139,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 173,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 206,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 464,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 536,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 545,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 560,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 672,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 795,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 811,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 922,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 964,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 994,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 1009,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 668,
+      "kind": "SQLite RETURNING use"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 92,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 103,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 159,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 181,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 235,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 257,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 389,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 400,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 281,
+      "kind": "FTS MATCH"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 282,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 291,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 460,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 494,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 21,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 28,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 41,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 48,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 53,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 100,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 100,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 104,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 104,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 236,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 239,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 329,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 385,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 419,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 420,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 427,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 439,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 451,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 457,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 461,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 469,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 478,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 481,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 481,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 490,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 490,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 500,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 501,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 505,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 510,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 16,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1404,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1410,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1415,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1446,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1452,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3102,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3332,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3871,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4725,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 82,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 96,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 160,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 249,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 249,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 249,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 259,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 259,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 259,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 262,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 498,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 857,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 999,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1115,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1149,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1260,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1265,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1307,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1321,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1333,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1395,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1438,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1526,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1528,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1531,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1540,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1541,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1551,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1610,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1612,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1620,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1629,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1671,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1742,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1757,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1789,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1818,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1819,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1827,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1946,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1954,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1957,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1958,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1961,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2002,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2003,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2004,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2026,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2030,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2038,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2041,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2050,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2050,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2106,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2107,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2141,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2143,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2143,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2144,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2144,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2160,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2178,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2178,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2178,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2179,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2179,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2180,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2180,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2329,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2366,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2376,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2432,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2445,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2500,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2516,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2528,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2586,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2596,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2613,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2623,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2658,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2669,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2702,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2743,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2744,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2744,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2828,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2917,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2970,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3041,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3065,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3171,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3171,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3186,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3313,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3317,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3453,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3711,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3727,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3798,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3865,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3890,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3903,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3918,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3922,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3943,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3947,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3968,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3970,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4214,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4280,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4305,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4574,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4606,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4783,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4835,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4865,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4872,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4908,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4997,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4997,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5002,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5002,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5007,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5007,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5065,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5083,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5083,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5133,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5133,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5133,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5133,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5183,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5186,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5186,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5186,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5191,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5194,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5194,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5194,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5236,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5236,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5236,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5238,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5252,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5253,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5253,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5253,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5335,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5336,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5386,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5427,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5452,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5462,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5525,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5656,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5688,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5695,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5700,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5702,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5772,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5772,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5777,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5777,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5780,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5780,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5780,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5790,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5816,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5849,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5849,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5865,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5865,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5931,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5988,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6014,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6049,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6054,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6220,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6240,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6298,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6350,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6359,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6370,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6446,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6498,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6523,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6531,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6532,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6532,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6534,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6538,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6543,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6551,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6562,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6571,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6575,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6579,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6583,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6632,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6682,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6724,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6732,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6763,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6777,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6779,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6791,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6797,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6807,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6811,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6924,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6937,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 801,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 810,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 846,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 881,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1172,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1436,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1476,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1648,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1663,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1713,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2094,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3686,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3898,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4666,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4684,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4698,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4007,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4052,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4345,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4349,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4354,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4364,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4375,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4382,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4387,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4390,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4395,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4404,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4409,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4414,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6959,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6962,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 20,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 31,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 37,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 51,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 134,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 135,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 195,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 232,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 233,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 264,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 349,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 390,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 393,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 43,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 44,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 596,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 1178,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 1237,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 1245,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 1254,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 1263,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 435,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 472,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 473,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\customer\\referral-loyalty-routes.js",
+      "line": 15,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\customer\\referral-loyalty-routes.js",
+      "line": 4,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\customer\\referral-loyalty-routes.js",
+      "line": 381,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\customer\\referral-loyalty-routes.js",
+      "line": 415,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\customer\\referral-loyalty-routes.js",
+      "line": 416,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\customer\\routes.js",
+      "line": 95,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 176,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 182,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 490,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 523,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 547,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 945,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1040,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1130,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1322,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 49,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 50,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 65,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 99,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 106,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 114,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 124,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 134,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 144,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 145,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 152,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 153,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 162,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 171,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 358,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 374,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 763,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 779,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 790,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 791,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 799,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 807,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 816,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 825,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 871,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 878,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 885,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 892,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 901,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 910,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 916,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 922,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1381,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1382,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1395,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 835,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 836,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 837,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1128,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1323,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 43,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 60,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 102,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 117,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 129,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 137,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 148,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 157,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 165,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 347,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 367,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 754,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 773,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 782,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 794,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 802,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 810,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 819,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 867,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 874,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 881,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 895,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 904,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 913,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1067,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1096,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1326,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1341,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1371,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1387,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 16,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 17,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 70,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 189,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 197,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 222,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 233,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 262,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 282,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 293,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 310,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 330,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 382,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 388,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 437,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 552,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 723,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 730,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 737,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 741,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 861,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1000,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1082,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1355,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\postgres\\sqlite-to-postgresql.js",
+      "line": 75,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\db\\postgres\\sqlite-to-postgresql.js",
+      "line": 10,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\storage\\s3-private-adapter.js",
+      "line": 54,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\storage\\s3-private-adapter.js",
+      "line": 133,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 266,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 311,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 315,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 348,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 446,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 463,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 519,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 525,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 679,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 702,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 751,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 933,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1060,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1158,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1304,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1335,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1488,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1551,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1564,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1577,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1593,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1748,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1768,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1778,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1868,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1868,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1869,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1869,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1908,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1908,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1909,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1909,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1945,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1945,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1946,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1946,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1987,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1987,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1988,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1988,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2002,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2002,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2003,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2003,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2019,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2028,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2028,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2029,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2029,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1878,
+      "kind": "julianday"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1878,
+      "kind": "julianday"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1880,
+      "kind": "julianday"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1880,
+      "kind": "julianday"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 627,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 995,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1232,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 41,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 47,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 55,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 60,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 65,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 75,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 77,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 87,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 88,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 111,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 141,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 157,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 159,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 176,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 183,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 7,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 18,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 27,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 34,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 47,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 48,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 64,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 65,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 86,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 87,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 124,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 125,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 148,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 160,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 171,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 183,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 184,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 199,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 214,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 227,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 247,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 248,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 268,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 269,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 278,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 279,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 286,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 293,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 294,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 306,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 307,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 327,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 328,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 345,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 357,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 362,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 363,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 377,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 395,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 396,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 421,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 424,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 425,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 437,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 446,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 464,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 465,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 480,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 492,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 505,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 514,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 533,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 534,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 564,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 565,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 584,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 616,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 627,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 637,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 646,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 663,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 674,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 693,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 694,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 705,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 720,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 737,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 749,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 756,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 797,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 798,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 808,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 828,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 829,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 856,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 857,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 868,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 895,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 896,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 916,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 933,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 946,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 956,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 972,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 973,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 984,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1028,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1047,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1057,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1071,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1085,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1102,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1103,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1114,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1200,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1211,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1219,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1230,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1236,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1269,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1270,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1279,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1286,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1299,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1309,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1317,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1333,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1345,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1355,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1366,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1377,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1390,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1403,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1423,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1424,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1437,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1451,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1452,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1462,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1476,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1492,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1503,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1518,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1524,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1538,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1551,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1563,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1581,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1600,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1601,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1610,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1627,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1663,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1664,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1697,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1698,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1714,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1726,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1744,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1760,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1778,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1800,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1810,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1825,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1835,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1858,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1872,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1896,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1908,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1909,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1918,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1927,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1937,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1947,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1959,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1971,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2008,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2009,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2020,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2033,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2043,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2054,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2060,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2076,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2090,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2101,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2118,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2119,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2131,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2140,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2141,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2150,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2159,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2175,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2176,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2188,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2199,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2215,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2223,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2231,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2239,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2249,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2262,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2272,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2281,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2337,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2352,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2365,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2381,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2392,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2423,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2446,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2457,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2466,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2477,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2486,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2500,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2509,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2510,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2528,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2542,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2552,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2559,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2573,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2588,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2589,
+      "kind": "strftime"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 12,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 31,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 38,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 52,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 69,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 78,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 91,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 139,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 152,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 164,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 175,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 191,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 203,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 218,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 240,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 252,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 273,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 298,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 312,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 333,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 350,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 368,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 382,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 400,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 410,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 430,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 441,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 451,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 469,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 484,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 497,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 519,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 538,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 547,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 578,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 620,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 631,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 641,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 650,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 667,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 679,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 698,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 709,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 724,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 741,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 802,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 812,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 833,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 861,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 872,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 881,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 900,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 909,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 922,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 938,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 950,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 962,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 977,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 990,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1002,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1017,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1040,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1053,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1062,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1077,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1090,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1107,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1196,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1204,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1215,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1223,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1247,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1275,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1283,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1304,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1337,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1349,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1359,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1370,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1385,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1394,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1408,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1428,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1441,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1456,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1466,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1480,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1496,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1508,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1529,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1545,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1555,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1569,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1592,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1605,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1614,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1632,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1642,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1668,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1679,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1702,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1718,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1735,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1753,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1764,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1782,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1804,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1814,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1829,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1842,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1850,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1862,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1876,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1900,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1913,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1922,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1931,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1941,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1952,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1964,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1985,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2013,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2024,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2037,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2047,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2058,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2070,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2081,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2094,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2105,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2123,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2135,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2145,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2154,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2163,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2180,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2192,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2211,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2219,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2227,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2243,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2256,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2269,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2286,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2303,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2315,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2325,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2341,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2357,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2369,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2385,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2397,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2406,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2417,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2427,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2438,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2451,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2461,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2471,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2481,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2519,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2532,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2546,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2563,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 1,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "DATABASE_SCHEMA.sql",
+      "line": 2,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "INFINITY-CREATORS\\shared\\js\\common.js",
+      "line": 32,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\academy-assignment-page.js",
+      "line": 12,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\academy-exam-page.js",
+      "line": 51,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\ai-assistant.js",
+      "line": 169,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\ai-assistant.js",
+      "line": 169,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\ai-assistant.js",
+      "line": 174,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\ai-assistant.js",
+      "line": 174,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 7,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 11,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 12,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 525,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 1357,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 1362,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 1383,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 1835,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 1836,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 2110,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 2159,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 2192,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 2503,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\app.js",
+      "line": 2508,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\appointments-admin.js",
+      "line": 136,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\appointments-admin.js",
+      "line": 140,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\appointments-admin.js",
+      "line": 144,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\appointments-i18n.js",
+      "line": 207,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\appointments.js",
+      "line": 81,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\appointments.js",
+      "line": 82,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\creative-portfolio.js",
+      "line": 28,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\customer-experience.js",
+      "line": 22,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\homepage.js",
+      "line": 154,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\profiles.js",
+      "line": 6,
+      "kind": "FTS MATCH"
+    },
+    {
+      "file": "public\\assets\\js\\student-dashboard.js",
+      "line": 60,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\support.js",
+      "line": 138,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\support.js",
+      "line": 164,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\support.js",
+      "line": 197,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\support.js",
+      "line": 281,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\support.js",
+      "line": 337,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "public\\assets\\js\\workspace.js",
+      "line": 6,
+      "kind": "FTS MATCH"
+    },
+    {
+      "file": "scripts\\audit-sqlite-sql.js",
+      "line": 6,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "scripts\\audit-sqlite-sql.js",
+      "line": 10,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "scripts\\audit-sqlite-sql.js",
+      "line": 11,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "scripts\\audit-sqlite-sql.js",
+      "line": 12,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "scripts\\audit-sqlite-sql.js",
+      "line": 13,
+      "kind": "SQLite RETURNING use"
+    },
+    {
+      "file": "scripts\\backup.js",
+      "line": 14,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "scripts\\backup.js",
+      "line": 18,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "scripts\\backup.js",
+      "line": 22,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "scripts\\backup.js",
+      "line": 23,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "scripts\\check-database.js",
+      "line": 6,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "scripts\\check-database.js",
+      "line": 7,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "scripts\\create-admin.js",
+      "line": 13,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "scripts\\create-admin.js",
+      "line": 57,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "scripts\\create-admin.js",
+      "line": 16,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "scripts\\export-schema-inventory.js",
+      "line": 27,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "scripts\\export-schema-inventory.js",
+      "line": 34,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "scripts\\export-schema-inventory.js",
+      "line": 44,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 116,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 120,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 130,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 139,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 173,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 206,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 464,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 536,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 545,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 560,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 672,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 795,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 811,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 922,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 964,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 994,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 1009,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\routes.js",
+      "line": 668,
+      "kind": "SQLite RETURNING use"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 92,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 103,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 159,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 181,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 235,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 257,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 389,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 400,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 281,
+      "kind": "FTS MATCH"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 282,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\ai\\service.js",
+      "line": 291,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 460,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 494,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 21,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 28,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 41,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 48,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 53,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 100,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 100,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 104,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 104,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 236,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 239,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 329,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 385,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 419,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 420,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 427,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 439,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 451,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 457,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 461,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 469,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 478,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 481,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 481,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 490,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 490,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 500,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 501,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 505,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 510,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\analytics\\routes.js",
+      "line": 16,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1404,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1410,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1415,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1446,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1452,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3102,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3332,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3871,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4725,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 82,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 96,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 160,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 249,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 249,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 249,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 259,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 259,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 259,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 262,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 498,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 857,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 999,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1115,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1149,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1260,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1265,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1307,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1321,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1333,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1395,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1438,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1526,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1528,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1531,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1540,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1541,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1551,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1610,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1612,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1620,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1629,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1671,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1742,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1757,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1789,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1818,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1819,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1827,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1946,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1954,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1957,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1958,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1961,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2002,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2003,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2004,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2026,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2030,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2038,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2041,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2050,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2050,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2106,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2107,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2141,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2143,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2143,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2144,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2144,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2160,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2178,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2178,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2178,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2179,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2179,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2180,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2180,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2329,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2366,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2376,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2432,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2445,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2500,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2516,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2528,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2586,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2596,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2613,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2623,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2658,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2669,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2702,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2743,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2744,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2744,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2828,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2917,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2970,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3041,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3065,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3171,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3171,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3186,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3313,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3317,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3453,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3711,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3727,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3798,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3865,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3890,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3903,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3918,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3922,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3943,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3947,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3968,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3970,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4214,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4280,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4305,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4574,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4606,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4783,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4835,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4865,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4872,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4908,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4997,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4997,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5002,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5002,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5007,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5007,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5065,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5083,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5083,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5133,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5133,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5133,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5133,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5183,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5186,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5186,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5186,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5191,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5194,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5194,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5194,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5236,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5236,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5236,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5238,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5252,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5253,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5253,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5253,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5335,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5336,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5386,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5427,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5452,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5462,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5525,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5656,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5688,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5695,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5700,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5702,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5772,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5772,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5777,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5777,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5780,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5780,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5780,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5790,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5816,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5849,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5849,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5865,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5865,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5931,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 5988,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6014,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6049,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6054,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6220,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6240,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6298,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6350,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6359,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6370,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6446,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6498,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6523,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6531,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6532,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6532,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6534,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6538,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6543,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6551,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6562,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6571,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6575,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6579,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6583,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6632,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6682,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6724,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6732,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6763,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6777,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6779,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6791,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6797,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6807,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6811,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6924,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6937,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 801,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 810,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 846,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 881,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1172,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1436,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1476,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1648,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1663,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 1713,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 2094,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3686,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 3898,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4666,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4684,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4698,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4007,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4052,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4345,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4349,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4354,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4364,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4375,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4382,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4387,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4390,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4395,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4404,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4409,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 4414,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6959,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\app.js",
+      "line": 6962,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 20,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 31,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 37,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 51,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 134,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 135,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 195,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 232,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 233,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 264,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 349,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 390,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\appointments\\routes.js",
+      "line": 393,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 43,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 44,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 596,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 1178,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 1237,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 1245,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 1254,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 1263,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 435,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 472,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\creative\\routes.js",
+      "line": 473,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\customer\\referral-loyalty-routes.js",
+      "line": 15,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\customer\\referral-loyalty-routes.js",
+      "line": 4,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\customer\\referral-loyalty-routes.js",
+      "line": 381,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\customer\\referral-loyalty-routes.js",
+      "line": 415,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\customer\\referral-loyalty-routes.js",
+      "line": 416,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\customer\\routes.js",
+      "line": 95,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 176,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 182,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 490,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 523,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 547,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 945,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1040,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1130,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1322,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 49,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 50,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 65,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 99,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 106,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 114,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 124,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 134,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 144,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 145,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 152,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 153,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 162,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 171,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 358,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 374,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 763,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 779,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 790,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 791,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 799,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 807,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 816,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 825,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 871,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 878,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 885,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 892,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 901,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 910,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 916,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 922,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1381,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1382,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1395,
+      "kind": "strftime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 835,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 836,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 837,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1128,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1323,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 43,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 60,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 102,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 117,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 129,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 137,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 148,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 157,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 165,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 347,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 367,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 754,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 773,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 782,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 794,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 802,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 810,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 819,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 867,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 874,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 881,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 895,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 904,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 913,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1067,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1096,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1326,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1341,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1371,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1387,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 16,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 17,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 70,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 189,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 197,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 222,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 233,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 262,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 282,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 293,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 310,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 330,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 382,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 388,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 437,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 552,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 723,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 730,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 737,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 741,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 861,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1000,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1082,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\database.js",
+      "line": 1355,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "src\\db\\postgres\\sqlite-to-postgresql.js",
+      "line": 75,
+      "kind": "COLLATE NOCASE"
+    },
+    {
+      "file": "src\\db\\postgres\\sqlite-to-postgresql.js",
+      "line": 10,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "src\\storage\\s3-private-adapter.js",
+      "line": 54,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\storage\\s3-private-adapter.js",
+      "line": 133,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 266,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 311,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 315,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 348,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 446,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 463,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 519,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 525,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 679,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 702,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 751,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 933,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1060,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1158,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1304,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1335,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1488,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1551,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1564,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1577,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1593,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1748,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1768,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1778,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1868,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1868,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1869,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1869,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1908,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1908,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1909,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1909,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1945,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1945,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1946,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1946,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1987,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1987,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1988,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1988,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2002,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2002,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2003,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2003,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2019,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2028,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2028,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2029,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 2029,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1878,
+      "kind": "julianday"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1878,
+      "kind": "julianday"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1880,
+      "kind": "julianday"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1880,
+      "kind": "julianday"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 627,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 995,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\support\\routes.js",
+      "line": 1232,
+      "kind": "placeholder LIMIT"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 41,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 47,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 55,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 60,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 65,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 75,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 77,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 87,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 88,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 111,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 141,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 157,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 159,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 176,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "src\\support\\sla.js",
+      "line": 183,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\batch1.test.js",
+      "line": 43,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "tests\\batch1.test.js",
+      "line": 171,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "tests\\batch4.test.js",
+      "line": 48,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "tests\\batch6.test.js",
+      "line": 120,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\batch6.test.js",
+      "line": 121,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\batch6.test.js",
+      "line": 130,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\batch6.test.js",
+      "line": 180,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\batch6.test.js",
+      "line": 180,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\batch7.test.js",
+      "line": 116,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\batch9.test.js",
+      "line": 71,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\batch9.test.js",
+      "line": 169,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\batch9.test.js",
+      "line": 184,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\crm-batch3.test.js",
+      "line": 254,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "tests\\crm-batch3.test.js",
+      "line": 255,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 199,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 199,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 199,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 200,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 200,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 200,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 236,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 249,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 307,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 330,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "tests\\finance-batch1.test.js",
+      "line": 331,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "tests\\finance-batch2.test.js",
+      "line": 401,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "tests\\finance-batch2.test.js",
+      "line": 402,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "tests\\phase11.test.js",
+      "line": 81,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 180,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 341,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 398,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 405,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 615,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 837,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 918,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 938,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 938,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 1044,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 1131,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 1271,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 1271,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 1273,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 1305,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 1403,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 2347,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 2348,
+      "kind": "date/datetime"
+    },
+    {
+      "file": "tests\\portal.test.js",
+      "line": 2862,
+      "kind": "PRAGMA"
+    },
+    {
+      "file": "tests\\production-blockers.test.js",
+      "line": 102,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "tests\\role-matrix.test.js",
+      "line": 76,
+      "kind": "INSERT OR IGNORE/REPLACE"
+    },
+    {
+      "file": "tests\\sqlite-postgres-schema.test.js",
+      "line": 9,
+      "kind": "strftime"
+    },
+    {
+      "file": "tests\\sqlite-postgres-schema.test.js",
+      "line": 11,
+      "kind": "strftime"
+    },
+    {
+      "file": "tests\\sqlite-postgres-schema.test.js",
+      "line": 7,
+      "kind": "AUTOINCREMENT"
+    },
+    {
+      "file": "tests\\sqlite-postgres-schema.test.js",
+      "line": 17,
+      "kind": "AUTOINCREMENT"
+    }
+  ]
+}

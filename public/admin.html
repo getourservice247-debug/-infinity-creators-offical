@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administrator Portal | Infinity Creators</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body class="admin-body">
+  <a class="skip-link" href="#adminApp">Skip to administrator content</a>
+  <main id="adminApp">
+    <section id="adminLogin" class="admin-login">
+      <form id="adminLoginForm" class="auth-card">
+        <div class="brand"><img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo"></div>
+        <h1>Administrator login</h1>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Password<input type="password" name="password" required></label>
+        <button id="adminLoginSubmit" type="submit">Secure Login</button>
+        <p id="adminStatus" class="form-status"></p>
+      </form>
+    </section>
+    <section id="adminDashboard" hidden>
+      <aside class="admin-sidebar">
+        <a class="brand enterprise-brand" href="/"><img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo"><span><strong>INFINITY CREATORS</strong><small>YOUR TASK, OUR DUTY.</small></span></a>
+        <nav class="enterprise-nav" aria-label="Administrator navigation">
+          <span class="enterprise-nav-label">MAIN</span>
+          <button class="active" data-admin-view="overview"><span aria-hidden="true">▦</span>Overview</button>
+          <span class="enterprise-nav-label">PEOPLE</span>
+          <button data-admin-view="recipients"><span aria-hidden="true">♙</span>Recipients</button>
+          <button data-admin-view="unified-users"><span aria-hidden="true">U</span>User Management</button>
+          <span class="enterprise-nav-label">OPERATIONS</span>
+          <button data-admin-view="documents"><span aria-hidden="true">▤</span>Credentials</button>
+          <button data-admin-view="issue"><span aria-hidden="true">＋</span>Issue Credential</button>
+          <button data-admin-view="corrections"><span aria-hidden="true">✓</span>Corrections</button>
+          <span class="enterprise-nav-label">EDUCATION &amp; ACADEMY</span>
+          <button data-admin-view="academy-courses"><span aria-hidden="true">A</span>Courses</button>
+          <button data-admin-view="academy-enrollments"><span aria-hidden="true">E</span>Enrollments</button>
+          <button data-admin-view="academy-modules"><span aria-hidden="true">M</span>Course Modules</button>
+          <button data-admin-view="academy-lessons"><span aria-hidden="true">L</span>Lesson Management</button>
+          <button data-admin-view="academy-progress"><span aria-hidden="true">P</span>Learning Progress</button>
+          <span class="enterprise-nav-label">ASSIGNMENTS &amp; ASSESSMENTS</span>
+          <button data-admin-view="academy-assignment-overview"><span aria-hidden="true">O</span>Assignment Overview</button>
+          <button data-admin-view="academy-assignment-all"><span aria-hidden="true">A</span>All Assignments</button>
+          <button data-admin-view="academy-submissions"><span aria-hidden="true">S</span>Submissions</button>
+          <button data-admin-view="academy-pending-reviews"><span aria-hidden="true">R</span>Pending Reviews</button>
+          <button data-admin-view="academy-graded"><span aria-hidden="true">G</span>Graded Assignments</button>
+          <span class="enterprise-nav-label">EXAMS &amp; INSTRUCTORS</span>
+          <button data-admin-view="academy-exams"><span aria-hidden="true">X</span>Examinations</button>
+          <button data-admin-view="academy-question-bank"><span aria-hidden="true">Q</span>Question Bank</button>
+          <button data-admin-view="academy-exam-results"><span aria-hidden="true">R</span>Exam Results &amp; Grading</button>
+          <button data-admin-view="academy-instructors"><span aria-hidden="true">I</span>Instructors</button>
+          <span class="enterprise-nav-label">ACADEMIC RECORDS</span>
+          <button data-admin-view="academy-attendance"><span aria-hidden="true">T</span>Attendance</button>
+          <button data-admin-view="academy-certificates"><span aria-hidden="true">C</span>Certificates</button>
+          <span class="enterprise-nav-label">PAYMENTS</span>
+          <button data-admin-view="academy-finance"><span aria-hidden="true">$</span>Finance &amp; Payments</button>
+          <span class="enterprise-nav-label">REGISTRATION &amp; CRM</span>
+          <button data-admin-view="crm-overview"><span aria-hidden="true">O</span>CRM Overview</button>
+          <button data-admin-view="creative-operations"><span aria-hidden="true">W</span>Creative Operations</button>
+          <button data-admin-view="crm-customers"><span aria-hidden="true">C</span>Customers</button>
+          <button data-admin-view="crm-catalogue"><span aria-hidden="true">S</span>Service Catalogue</button>
+          <button data-admin-view="crm-orders"><span aria-hidden="true">R</span>Orders</button>
+          <button data-admin-view="crm-quotations"><span aria-hidden="true">Q</span>Quotations</button>
+          <button data-admin-view="crm-projects"><span aria-hidden="true">P</span>Projects</button>
+          <button data-admin-view="crm-messages"><span aria-hidden="true">M</span>Messages</button>
+          <button data-admin-view="crm-reports"><span aria-hidden="true">A</span>Reports</button>
+          <span class="enterprise-nav-label">ENGAGEMENT &amp; PROFILES</span>
+          <button data-admin-view="support-overview"><span aria-hidden="true">N</span>Notification Activity</button>
+          <button data-admin-view="crm-messages"><span aria-hidden="true">C</span>Communication</button>
+          <button data-admin-view="crm-reports"><span aria-hidden="true">R</span>Referrals &amp; Reports</button>
+          <button data-admin-view="unified-users"><span aria-hidden="true">M</span>Membership</button>
+          <button data-admin-view="organization-meetings"><span aria-hidden="true">A</span>Appointments</button>
+          <a class="enterprise-nav-link" data-admin-permission="profile.view.private" href="/admin/profiles"><span aria-hidden="true">P</span>Profile Management</a>
+          <span class="enterprise-nav-label">ORGANIZATION</span>
+          <button data-admin-view="organization-overview"><span aria-hidden="true">O</span>Organization Overview</button>
+          <button data-admin-view="organization-departments"><span aria-hidden="true">D</span>Departments</button>
+          <button data-admin-view="organization-positions"><span aria-hidden="true">P</span>Positions</button>
+          <button data-admin-view="organization-staff"><span aria-hidden="true">S</span>Staff &amp; Employees</button>
+          <button data-admin-view="organization-tasks"><span aria-hidden="true">T</span>Tasks &amp; Approvals</button>
+          <button data-admin-view="organization-documents"><span aria-hidden="true">F</span>Documents</button>
+          <button data-admin-view="organization-meetings"><span aria-hidden="true">M</span>Meetings</button>
+          <span class="enterprise-nav-label">FINANCE</span>
+          <button data-admin-view="finance-overview"><span aria-hidden="true">$</span>Finance Overview</button>
+          <button data-admin-view="finance-accounts"><span aria-hidden="true">A</span>Chart of Accounts</button>
+          <button data-admin-view="finance-invoices"><span aria-hidden="true">I</span>Invoices</button>
+          <button data-admin-view="finance-payments"><span aria-hidden="true">P</span>Payments</button>
+          <button data-admin-view="finance-expenses"><span aria-hidden="true">E</span>Expenses</button>
+          <button data-admin-view="finance-budgets"><span aria-hidden="true">B</span>Department Budgets</button>
+          <button data-admin-view="finance-journals"><span aria-hidden="true">J</span>Journals</button>
+          <button data-admin-view="finance-refunds"><span aria-hidden="true">R</span>Refunds</button>
+          <button data-admin-view="finance-payroll"><span aria-hidden="true">R</span>Payroll</button>
+          <button data-admin-view="finance-reports"><span aria-hidden="true">Σ</span>Reports &amp; Periods</button>
+          <button data-admin-view="analytics"><span aria-hidden="true">A</span>Analytics</button>
+          <span class="enterprise-nav-label">CUSTOMER SUPPORT</span>
+          <button data-admin-view="support-overview"><span aria-hidden="true">S</span>Support Overview</button>
+          <button data-admin-view="support-tickets"><span aria-hidden="true">T</span>All Tickets</button>
+          <button data-admin-view="support-complaints"><span aria-hidden="true">C</span>Complaints</button>
+          <button data-admin-view="support-knowledge"><span aria-hidden="true">H</span>Knowledge Base</button>
+          <button data-admin-view="support-sla"><span aria-hidden="true">⏱</span>SLA Configuration</button>
+          <button data-admin-view="support-analytics"><span aria-hidden="true">▤</span>Reports &amp; Export</button>
+          <button data-admin-view="support-options"><span aria-hidden="true">⚙</span>Categories &amp; Priorities</button>
+          <button data-admin-view="support-audit"><span aria-hidden="true">◷</span>Support Audit</button>
+          <span class="enterprise-nav-label">SYSTEM</span>
+          <button data-admin-view="owner-setup"><span aria-hidden="true">✓</span>Owner Setup</button>
+          <button data-admin-view="ai-assistant"><span aria-hidden="true">✦</span>AI Assistant</button>
+          <button data-admin-view="audit"><span aria-hidden="true">◷</span>Audit Log</button>
+        </nav>
+        <button id="adminLogout" class="enterprise-logout"><span aria-hidden="true">↪</span>Logout</button>
+      </aside>
+      <div class="admin-content">
+        <header class="enterprise-header">
+          <div class="enterprise-title"><p>SUPER ADMIN CONTROL CENTRE</p><h1 id="adminTitle">Overview</h1></div>
+          <div class="enterprise-tools">
+            <button id="dashboardTheme" type="button" aria-label="Toggle dashboard theme">◐</button>
+            <span id="adminIdentity" class="enterprise-admin"></span>
+            <button id="adminLogoutTop" type="button" aria-label="Log out">Logout</button>
+          </div>
+        </header>
+        <div id="adminView"></div>
+      </div>
+    </section>
+  </main>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

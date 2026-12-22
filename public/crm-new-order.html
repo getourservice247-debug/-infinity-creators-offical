@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Service Order | Infinity Creators</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/services" aria-label="Infinity Creators services">
+      <img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo">
+    </a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="/services">Services</a><a href="/portfolio">Portfolio &amp; reviews</a><a href="/account">My account</a></nav>
+  </header>
+  <main class="verify-page">
+    <section class="verify-card">
+      <p class="eyebrow">Creative &amp; Business Services</p>
+      <h1>New Service Request</h1>
+      <p>Choose an active public service and configured package, or request a custom quotation. Your order is not charged until a quotation is approved.</p>
+      <p><a class="creative-text-link" href="/services">Back to service catalogue</a> · <a class="creative-text-link" href="/account">Sign in or create an account</a></p>
+      <p id="orderStatus" class="form-status" role="status" aria-live="polite"></p>
+      <form id="crmOrderForm" class="admin-panel admin-form">
+        <label>Category<select id="orderCategory" name="categoryId"></select></label>
+        <label>Service<select id="orderService" name="serviceId"></select></label>
+        <label class="full">Package<select id="orderPackage" name="packageId"></select></label>
+        <p id="orderPrice" class="full" aria-live="polite"></p>
+        <fieldset id="orderAddons" class="full" hidden><legend>Optional add-ons</legend><div id="orderAddonList"></div></fieldset>
+        <label class="full">Project title<input name="projectTitle" maxlength="180" required></label>
+        <label class="full">Project description<textarea name="projectDescription" rows="5" maxlength="20000" required></textarea></label>
+        <label class="full">Customer requirements<textarea name="customerRequirements" rows="5" maxlength="20000"></textarea></label>
+        <label>Reference links<input name="referenceLinks" maxlength="2000"></label>
+        <label>Preferred style<input name="preferredStyle" maxlength="200"></label>
+        <label>Expected delivery date<input type="date" name="expectedDeliveryDate"></label>
+        <label>Promotion code (optional)<input name="promotionCode" maxlength="40" autocomplete="off"></label>
+        <label class="full">Attachments<input type="file" name="files" multiple accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.zip"></label>
+        <label class="full">Additional notes<textarea name="additionalNotes" rows="3"></textarea></label>
+        <button class="full primary" type="submit">Submit Order</button>
+      </form>
+    </section>
+  </main>
+  <script src="/assets/js/creative-order.js" defer></script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

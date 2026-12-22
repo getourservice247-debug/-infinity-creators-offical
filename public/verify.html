@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify Document | Infinity Creators</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body>
+  <header class="site-header compact">
+    <a class="brand" href="/"><img src="/logo/logo.png" alt="Infinity Creators" class="brand-logo"></a>
+    <nav class="main-nav" data-unified-navigation aria-label="Unified main navigation"><a href="/">Home</a><a class="active" href="/verify">Verify Document</a><a href="/admin">Admin Login</a></nav>
+  </header>
+  <main class="verify-page">
+    <section class="verify-card">
+      <p class="eyebrow">Official database search</p>
+      <h1>Verify a document</h1>
+      <form id="verifyForm" class="verify-form">
+        <label for="identifier">Document ID or verification code</label>
+        <input id="identifier" name="identifier" required autocomplete="off" placeholder="Example: IC-CERT-2026-00001">
+        <button type="submit">Verify Document</button>
+      </form>
+    </section>
+    <section id="verifyResult" class="result-card" aria-live="polite"></section>
+  </main>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/unified-experience.js" defer></script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

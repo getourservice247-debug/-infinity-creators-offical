@@ -1,0 +1,45 @@
+{
+  "name": "infinity-creators-verification",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official document verification and digital credential platform",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "build:static": "node scripts/build-static-site.js",
+    "export:postgres": "node scripts/export-postgres-schema.js",
+    "postgres:inventory": "node scripts/export-schema-inventory.js",
+    "postgres:audit": "node scripts/audit-sqlite-sql.js",
+    "postgres:migrate:test": "node scripts/postgres-migrate.js",
+    "postgres:rollback:test": "node scripts/postgres-rollback.js",
+    "postgres:verify:real": "node scripts/verify-real-postgres.js",
+    "storage:verify:real": "node scripts/verify-real-storage.js",
+    "backup:verify": "node scripts/verify-backup-recovery.js",
+    "netlify:check": "node scripts/check-netlify-config.js",
+    "config:validate": "node scripts/validate-production-config.js",
+    "test": "node --test tests/*.test.js",
+    "backup": "node scripts/backup.js",
+    "create-admin": "node scripts/create-admin.js",
+    "reset-admin": "node scripts/create-admin.js --reset-password",
+    "reset-admin-lockout": "node scripts/reset-admin-lockout.js",
+    "check:links": "node scripts/check-modular-links.js",
+    "check:controller": "node scripts/check-central-controller.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "pdfkit": "^0.17.2",
+    "pg": "^8.16.3",
+    "qrcode": "^1.5.4"
+  }
+}

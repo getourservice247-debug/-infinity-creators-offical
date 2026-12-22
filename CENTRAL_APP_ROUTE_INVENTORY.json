@@ -1,0 +1,3085 @@
+{
+  "source": "src/app.js",
+  "liveDataRead": false,
+  "centralRouteCount": 342,
+  "routes": [
+    {
+      "method": "GET",
+      "target": "'/sw.js'",
+      "line": 687
+    },
+    {
+      "method": "GET",
+      "target": "'/manifest.webmanifest'",
+      "line": 690
+    },
+    {
+      "method": "GET",
+      "target": "'/admin'",
+      "line": 784
+    },
+    {
+      "method": "GET",
+      "target": "'/account'",
+      "line": 785
+    },
+    {
+      "method": "GET",
+      "target": "'/verify'",
+      "line": 786
+    },
+    {
+      "method": "GET",
+      "target": "'/verify/:identifier'",
+      "line": 787
+    },
+    {
+      "method": "GET",
+      "target": "'/login'",
+      "line": 788
+    },
+    {
+      "method": "GET",
+      "target": "'/register'",
+      "line": 789
+    },
+    {
+      "method": "GET",
+      "target": "'/forgot-password'",
+      "line": 790
+    },
+    {
+      "method": "GET",
+      "target": "'/reset-password'",
+      "line": 791
+    },
+    {
+      "method": "GET",
+      "target": "'/profile'",
+      "line": 792
+    },
+    {
+      "method": "GET",
+      "target": "'/members'",
+      "line": 793
+    },
+    {
+      "method": "GET",
+      "target": "'/profiles'",
+      "line": 794
+    },
+    {
+      "method": "GET",
+      "target": "'/profiles/:username'",
+      "line": 795
+    },
+    {
+      "method": "GET",
+      "target": "'/admin/profiles'",
+      "line": 796
+    },
+    {
+      "method": "GET",
+      "target": "'/referrals'",
+      "line": 797
+    },
+    {
+      "method": "GET",
+      "target": "'/admin/referrals'",
+      "line": 798
+    },
+    {
+      "method": "GET",
+      "target": "'/offers'",
+      "line": 799
+    },
+    {
+      "method": "GET",
+      "target": "'/admin/promotions'",
+      "line": 800
+    },
+    {
+      "method": "GET",
+      "target": "'/appointments'",
+      "line": 801
+    },
+    {
+      "method": "GET",
+      "target": "'/admin/appointments'",
+      "line": 802
+    },
+    {
+      "method": "GET",
+      "target": "'/workspace'",
+      "line": 803
+    },
+    {
+      "method": "GET",
+      "target": "'/workspace/projects/:id'",
+      "line": 804
+    },
+    {
+      "method": "GET",
+      "target": "'/help'",
+      "line": 805
+    },
+    {
+      "method": "GET",
+      "target": "'/support'",
+      "line": 806
+    },
+    {
+      "method": "GET",
+      "target": "'/my-wallet'",
+      "line": 807
+    },
+    {
+      "method": "GET",
+      "target": "'/documents'",
+      "line": 808
+    },
+    {
+      "method": "GET",
+      "target": "'/ai-assistant'",
+      "line": 809
+    },
+    {
+      "method": "GET",
+      "target": "'/services'",
+      "line": 810
+    },
+    {
+      "method": "GET",
+      "target": "'/service-order'",
+      "line": 811
+    },
+    {
+      "method": "GET",
+      "target": "'/portfolio'",
+      "line": 812
+    },
+    {
+      "method": "GET",
+      "target": "'/dashboard'",
+      "line": 813
+    },
+    {
+      "method": "GET",
+      "target": "['/notifications','/my-orders','/orders/:id','/my-projects','/projects/:id','/messages']",
+      "line": 814
+    },
+    {
+      "method": "GET",
+      "target": "'/academy/learn/:courseSlug'",
+      "line": 815
+    },
+    {
+      "method": "GET",
+      "target": "'/academy/assignments/:assignmentId'",
+      "line": 816
+    },
+    {
+      "method": "GET",
+      "target": "'/academy/exams/:examId'",
+      "line": 817
+    },
+    {
+      "method": "GET",
+      "target": "'/api/profiles'",
+      "line": 846
+    },
+    {
+      "method": "GET",
+      "target": "'/api/profiles/:username'",
+      "line": 877
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/profiles'",
+      "line": 933
+    },
+    {
+      "method": "PATCH",
+      "target": "'/api/admin/profiles/:id'",
+      "line": 958
+    },
+    {
+      "method": "GET",
+      "target": "'/api/workspace/projects'",
+      "line": 1052
+    },
+    {
+      "method": "GET",
+      "target": "'/api/workspace/projects/:id'",
+      "line": 1093
+    },
+    {
+      "method": "POST",
+      "target": "'/api/workspace/projects/:id/subtasks'",
+      "line": 1161
+    },
+    {
+      "method": "POST",
+      "target": "'/api/workspace/tasks/:taskId/subtasks'",
+      "line": 1191
+    },
+    {
+      "method": "PATCH",
+      "target": "'/api/workspace/subtasks/:id'",
+      "line": 1209
+    },
+    {
+      "method": "POST",
+      "target": "'/api/workspace/projects/:id/comments'",
+      "line": 1235
+    },
+    {
+      "method": "POST",
+      "target": "'/api/workspace/projects/:id/updates'",
+      "line": 1273
+    },
+    {
+      "method": "GET",
+      "target": "'/api/health'",
+      "line": 1300
+    },
+    {
+      "method": "GET",
+      "target": "'/api/categories'",
+      "line": 1315
+    },
+    {
+      "method": "GET",
+      "target": "'/api/stats'",
+      "line": 1325
+    },
+    {
+      "method": "GET",
+      "target": "'/api/public/recent'",
+      "line": 1349
+    },
+    {
+      "method": "POST",
+      "target": "'/api/verify'",
+      "line": 1380
+    },
+    {
+      "method": "GET",
+      "target": "'/api/verify/:identifier'",
+      "line": 1444
+    },
+    {
+      "method": "GET",
+      "target": "'/api/public/profile/:username'",
+      "line": 1495
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/documents'",
+      "line": 1559
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/documents'",
+      "line": 1576
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/documents/:id/approve'",
+      "line": 1639
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/documents/:id/reject'",
+      "line": 1651
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/documents/:id/revoke'",
+      "line": 1663
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/documents/:id/qr'",
+      "line": 1676
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/documents/:id/file'",
+      "line": 1682
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/documents/:id/file'",
+      "line": 1691
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/credential-corrections'",
+      "line": 1701
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/corrections'",
+      "line": 1710
+    },
+    {
+      "method": "POST",
+      "target": "'/api/auth/register'",
+      "line": 1719
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/register'",
+      "line": 1808
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/login'",
+      "line": 1842
+    },
+    {
+      "method": "POST",
+      "target": "'/api/auth/login'",
+      "line": 1857
+    },
+    {
+      "method": "GET",
+      "target": "'/api/auth/csrf'",
+      "line": 1910
+    },
+    {
+      "method": "GET",
+      "target": "'/api/auth/me'",
+      "line": 1911
+    },
+    {
+      "method": "POST",
+      "target": "['/api/auth/logout','/api/recipient/logout']",
+      "line": 1943
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/me'",
+      "line": 1948
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/login'",
+      "line": 1969
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/logout'",
+      "line": 2003
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/me'",
+      "line": 2007
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/owner-setup'",
+      "line": 2020
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/owner-setup/:itemKey'",
+      "line": 2038
+    },
+    {
+      "method": "GET",
+      "target": "'/api/academy/categories'",
+      "line": 2086
+    },
+    {
+      "method": "GET",
+      "target": "'/api/academy/courses'",
+      "line": 2087
+    },
+    {
+      "method": "GET",
+      "target": "'/api/academy/courses/:slug'",
+      "line": 2095
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/academy/enroll'",
+      "line": 2112
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy'",
+      "line": 2125
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy/courses/:slug/learning'",
+      "line": 2162
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/academy/lessons/:lessonId/access'",
+      "line": 2186
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/academy/lessons/:lessonId/complete'",
+      "line": 2201
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy/assignments'",
+      "line": 2224
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy/assignments/:id'",
+      "line": 2246
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/academy/assignments/:id/submissions'",
+      "line": 2263
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy/submissions/files/:fileId'",
+      "line": 2305
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/submissions/files/:fileId'",
+      "line": 2317
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/lessons/:id/resources'",
+      "line": 2330
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy/resources/:id/download'",
+      "line": 2362
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/resources/:id/download'",
+      "line": 2375
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy/exams'",
+      "line": 2387
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/academy/exams/:id/start'",
+      "line": 2441
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/academy/exam-attempts/:id/answers'",
+      "line": 2495
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/academy/exam-attempts/:id/submit'",
+      "line": 2519
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/dashboard'",
+      "line": 2575
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/analytics/overview'",
+      "line": 2623
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/analytics/csv'",
+      "line": 2649
+    },
+    {
+      "method": "GET",
+      "target": "'/api/ai/status'",
+      "line": 2663
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/recipients'",
+      "line": 2666
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/courses'",
+      "line": 2729
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/courses/:id/readiness'",
+      "line": 2748
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/courses/:id/requirements'",
+      "line": 2754
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/academy/courses/:id/requirements'",
+      "line": 2764
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/enrollments'",
+      "line": 2797
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/enrollments'",
+      "line": 2808
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/enrollments/:id/status'",
+      "line": 2820
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/progress'",
+      "line": 2830
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/courses'",
+      "line": 2854
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/academy/courses/:id'",
+      "line": 2866
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/courses/:id/status'",
+      "line": 2885
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/courses/:id/modules'",
+      "line": 2898
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/courses/:id/modules'",
+      "line": 2911
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/academy/modules/:id'",
+      "line": 2930
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/courses/:id/modules/reorder'",
+      "line": 2953
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/modules/:id/status'",
+      "line": 2971
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/modules/:id/lessons'",
+      "line": 2981
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/modules/:id/lessons'",
+      "line": 2987
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/academy/lessons/:id'",
+      "line": 3010
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/lessons/:id/status'",
+      "line": 3039
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/modules/:moduleId/lessons/reorder'",
+      "line": 3049
+    },
+    {
+      "method": "DELETE",
+      "target": "'/api/admin/academy/lessons/:id'",
+      "line": 3068
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/assignments'",
+      "line": 3084
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/assignments'",
+      "line": 3094
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/submissions'",
+      "line": 3123
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/submissions/:id/grade'",
+      "line": 3140
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/assignments/reports/statistics'",
+      "line": 3163
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/submissions/:id/resubmit'",
+      "line": 3184
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/questions'",
+      "line": 3199
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/questions'",
+      "line": 3248
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/academy/questions/:id'",
+      "line": 3264
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/exams'",
+      "line": 3286
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/exams/:id/preview'",
+      "line": 3297
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/exams'",
+      "line": 3318
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/academy/exams/:id'",
+      "line": 3346
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/academy/exams/:id/questions'",
+      "line": 3370
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/exams/:id/status'",
+      "line": 3408
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/exam-attempts'",
+      "line": 3423
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/exam-attempts/:id/grade'",
+      "line": 3454
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/exams/:id/results/release'",
+      "line": 3511
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/instructors'",
+      "line": 3519
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/instructors'",
+      "line": 3533
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/instructors/:id/courses'",
+      "line": 3546
+    },
+    {
+      "method": "DELETE",
+      "target": "'/api/admin/academy/instructors/:id/courses/:courseId'",
+      "line": 3555
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/attendance/sessions'",
+      "line": 3565
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/attendance/reports'",
+      "line": 3575
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/finance/reports'",
+      "line": 3598
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/attendance/sessions'",
+      "line": 3616
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/attendance/sessions/:id/records'",
+      "line": 3624
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/enrollment-results'",
+      "line": 3967
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/enrollments/:id/result'",
+      "line": 3980
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/certificates/eligibility'",
+      "line": 4022
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/certificates'",
+      "line": 4043
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/programmes'",
+      "line": 4109
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/programmes'",
+      "line": 4128
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/academy/programmes/:id/courses'",
+      "line": 4149
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/programmes/:id/students'",
+      "line": 4169
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy/programme-progress'",
+      "line": 4187
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/certificates/recalculate'",
+      "line": 4193
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/certificates/:id/view'",
+      "line": 4210
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/academy/certificates/:id/download'",
+      "line": 4216
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/certificates/issue'",
+      "line": 4222
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/academy/certificates/:id/revoke'",
+      "line": 4240
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy/certificates'",
+      "line": 4262
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy/certificates/:id/view'",
+      "line": 4274
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/academy/certificates/:id/download'",
+      "line": 4279
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/academy/checkout'",
+      "line": 4287
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/academy/payments/:id/confirm-sandbox'",
+      "line": 4309
+    },
+    {
+      "method": "GET",
+      "target": "'/api/profile'",
+      "line": 4328
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/profile'",
+      "line": 4334
+    },
+    {
+      "method": "GET",
+      "target": "'/api/members'",
+      "line": 4343
+    },
+    {
+      "method": "GET",
+      "target": "'/api/members/:username'",
+      "line": 4347
+    },
+    {
+      "method": "GET",
+      "target": "'/api/account/sessions'",
+      "line": 4352
+    },
+    {
+      "method": "DELETE",
+      "target": "'/api/account/sessions/:id'",
+      "line": 4355
+    },
+    {
+      "method": "POST",
+      "target": "'/api/account/logout-all'",
+      "line": 4360
+    },
+    {
+      "method": "POST",
+      "target": "'/api/account/password'",
+      "line": 4362
+    },
+    {
+      "method": "POST",
+      "target": "'/api/auth/forgot-password'",
+      "line": 4377
+    },
+    {
+      "method": "POST",
+      "target": "'/api/auth/reset-password'",
+      "line": 4408
+    },
+    {
+      "method": "GET",
+      "target": "'/api/notifications'",
+      "line": 4442
+    },
+    {
+      "method": "POST",
+      "target": "'/api/notifications/:id/read'",
+      "line": 4462
+    },
+    {
+      "method": "POST",
+      "target": "'/api/notifications/read-all'",
+      "line": 4470
+    },
+    {
+      "method": "DELETE",
+      "target": "'/api/notifications/:id'",
+      "line": 4473
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/experience/orders'",
+      "line": 4481
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/experience/orders/:id'",
+      "line": 4506
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/experience/projects'",
+      "line": 4530
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/experience/projects/:id'",
+      "line": 4545
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/experience/messages'",
+      "line": 4562
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/experience/messages/crm/:conversationId'",
+      "line": 4579
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/experience/projects/:id/comments'",
+      "line": 4585
+    },
+    {
+      "method": "GET",
+      "target": "'/api/dashboard'",
+      "line": 4597
+    },
+    {
+      "method": "GET",
+      "target": "'/api/preferences'",
+      "line": 4704
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/preferences'",
+      "line": 4722
+    },
+    {
+      "method": "GET",
+      "target": "'/api/search'",
+      "line": 4765
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/organization'",
+      "line": 4878
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/organization/departments'",
+      "line": 4894
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/organization/positions'",
+      "line": 4906
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/organization/staff'",
+      "line": 4914
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/organization/tasks'",
+      "line": 4924
+    },
+    {
+      "method": "GET",
+      "target": "'/api/organization/approvals'",
+      "line": 4932
+    },
+    {
+      "method": "POST",
+      "target": "'/api/organization/approvals'",
+      "line": 4954
+    },
+    {
+      "method": "POST",
+      "target": "'/api/organization/approvals/:id/documents'",
+      "line": 4970
+    },
+    {
+      "method": "GET",
+      "target": "'/api/organization/approvals/:id/documents/:documentId'",
+      "line": 4989
+    },
+    {
+      "method": "GET",
+      "target": "'/api/organization/approvals/:id/documents'",
+      "line": 5006
+    },
+    {
+      "method": "POST",
+      "target": "'/api/organization/approvals/:id/cancel'",
+      "line": 5019
+    },
+    {
+      "method": "POST",
+      "target": "'/api/organization/approvals/:id/resubmit'",
+      "line": 5028
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/organization/approvals/:id/decision'",
+      "line": 5037
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/organization/approvals/:id/assign'",
+      "line": 5067
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/organization/approvals/:id/history'",
+      "line": 5092
+    },
+    {
+      "method": "GET",
+      "target": "'/api/organization/documents'",
+      "line": 5101
+    },
+    {
+      "method": "GET",
+      "target": "'/api/organization/meetings'",
+      "line": 5109
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/organization/departments'",
+      "line": 5112
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/organization/departments/:id'",
+      "line": 5129
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/organization/positions'",
+      "line": 5144
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/organization/staff'",
+      "line": 5155
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/organization/tasks'",
+      "line": 5179
+    },
+    {
+      "method": "POST",
+      "target": "'/api/organization/leave'",
+      "line": 5199
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/organization/leaves'",
+      "line": 5215
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/organization/leaves/:id/decision'",
+      "line": 5224
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/organization/announcements'",
+      "line": 5238
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/organization/announcements'",
+      "line": 5241
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/organization/meetings'",
+      "line": 5250
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/users'",
+      "line": 5260
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/users/:id/verify-email-manually'",
+      "line": 5266
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/users/:id'",
+      "line": 5309
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/users/:id/suspend'",
+      "line": 5313
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/users/:id/restore'",
+      "line": 5320
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/accounts'",
+      "line": 5328
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/accounts'",
+      "line": 5331
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/finance/accounts/:id'",
+      "line": 5343
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/overview'",
+      "line": 5362
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/invoices'",
+      "line": 5375
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/invoices/:id'",
+      "line": 5382
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/invoices/:id/pdf'",
+      "line": 5388
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/approved-quotations'",
+      "line": 5410
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/payments'",
+      "line": 5420
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/expenses'",
+      "line": 5427
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/budgets'",
+      "line": 5439
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/budgets'",
+      "line": 5473
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/budgets/:id/decision'",
+      "line": 5504
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/budgets/:id/amend'",
+      "line": 5523
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/budgets/:id/history'",
+      "line": 5565
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/periods'",
+      "line": 5575
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/periods'",
+      "line": 5579
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/periods/:id/close'",
+      "line": 5589
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/periods/:id/lock'",
+      "line": 5608
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/journals'",
+      "line": 5615
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/journals'",
+      "line": 5663
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/journals/:id/post'",
+      "line": 5680
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/journals/:id/reverse'",
+      "line": 5695
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/invoices'",
+      "line": 5724
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/invoices/:id/issue'",
+      "line": 5829
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/finance/invoices/:id'",
+      "line": 5853
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/payments'",
+      "line": 5883
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/payments/:id/confirm'",
+      "line": 5906
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/refunds'",
+      "line": 6002
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/refunds'",
+      "line": 6013
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/refunds/:id/history'",
+      "line": 6026
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/refunds/:id/evidence/:evidenceId'",
+      "line": 6039
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/finance/refunds'",
+      "line": 6046
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/finance/invoices'",
+      "line": 6057
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/finance/payments'",
+      "line": 6060
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/finance/refunds'",
+      "line": 6063
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/finance/refunds/:id/evidence/:evidenceId'",
+      "line": 6072
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/finance/invoices/:id/pdf'",
+      "line": 6081
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/refunds/:id/decision'",
+      "line": 6095
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/refunds/:id/process'",
+      "line": 6115
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/expenses'",
+      "line": 6174
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/departments'",
+      "line": 6197
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/expenses/:id/decision'",
+      "line": 6205
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/expenses/:id/pay'",
+      "line": 6249
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/reports/trial-balance'",
+      "line": 6281
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/reports/profit-loss'",
+      "line": 6297
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/reports/ledger/:accountId'",
+      "line": 6313
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/reports/department'",
+      "line": 6327
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/payroll/employees'",
+      "line": 6346
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/payroll/profiles'",
+      "line": 6360
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/payroll'",
+      "line": 6396
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/payroll'",
+      "line": 6412
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/payroll/:id/status'",
+      "line": 6452
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/finance/payroll/:id/pay'",
+      "line": 6484
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/finance/payroll/:id/payslip.pdf'",
+      "line": 6515
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/finance/payroll'",
+      "line": 6540
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/finance/payroll/:id/payslip.pdf'",
+      "line": 6553
+    },
+    {
+      "method": "GET",
+      "target": "'/api/crm/catalogue'",
+      "line": 6578
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/overview'",
+      "line": 6581
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/customers'",
+      "line": 6595
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/catalogue'",
+      "line": 6613
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/categories'",
+      "line": 6619
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/services'",
+      "line": 6627
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/orders'",
+      "line": 6636
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/orders/:id/status'",
+      "line": 6651
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/orders/:id/assign'",
+      "line": 6676
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/orders/:id/project'",
+      "line": 6694
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/crm/orders/:id/messages'",
+      "line": 6719
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/crm/orders/:id/messages'",
+      "line": 6724
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/orders/:id/messages'",
+      "line": 6733
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/orders/:id/project'",
+      "line": 6742
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/projects/:id/milestones'",
+      "line": 6756
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/crm/milestones/:id'",
+      "line": 6763
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/projects/:id/tasks'",
+      "line": 6774
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/crm/tasks/:id'",
+      "line": 6788
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/crm/projects/:id'",
+      "line": 6803
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/projects/:id/status'",
+      "line": 6813
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/projects/:id/deliveries'",
+      "line": 6827
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/projects/:id/deliveries'",
+      "line": 6867
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/deliveries/:id/file'",
+      "line": 6871
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/crm/projects/:id/deliveries'",
+      "line": 6876
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/crm/deliveries/:id/decision'",
+      "line": 6885
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/crm/deliveries/:id/file'",
+      "line": 6920
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/orders/:id/notes'",
+      "line": 6929
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/orders/:id/notes'",
+      "line": 6937
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/tasks/:id/status'",
+      "line": 6945
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/messages'",
+      "line": 6951
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/reports'",
+      "line": 6967
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/reports.csv'",
+      "line": 7005
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/crm/dashboard'",
+      "line": 7042
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/crm/orders'",
+      "line": 7066
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/crm/orders'",
+      "line": 7101
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/crm/orders/:id'",
+      "line": 7104
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/crm/orders/:orderId/documents/:documentId'",
+      "line": 7111
+    },
+    {
+      "method": "DELETE",
+      "target": "'/api/recipient/crm/orders/:orderId/documents/:documentId'",
+      "line": 7119
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/crm/orders/:orderId/cancel'",
+      "line": 7128
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/orders/:orderId/documents/:documentId'",
+      "line": 7136
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/quotations'",
+      "line": 7143
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/quotations'",
+      "line": 7152
+    },
+    {
+      "method": "PUT",
+      "target": "'/api/admin/crm/quotations/:id'",
+      "line": 7196
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/quotations/:id/publish'",
+      "line": 7222
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/crm/quotations/:id/convert'",
+      "line": 7234
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/crm/quotations/:id/decision'",
+      "line": 7250
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/quotations/:id'",
+      "line": 7275
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/crm/quotations/:id'",
+      "line": 7280
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/quotations/:id/history'",
+      "line": 7288
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/crm/quotations/:id/pdf'",
+      "line": 7297
+    },
+    {
+      "method": "GET",
+      "target": "'/api/recipient/crm/quotations/:id/pdf'",
+      "line": 7320
+    },
+    {
+      "method": "GET",
+      "target": "'/api/services/packages'",
+      "line": 7342
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/services/packages'",
+      "line": 7350
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/services/projects/:orderId/versions'",
+      "line": 7361
+    },
+    {
+      "method": "POST",
+      "target": "'/api/admin/services/versions/:id/submit'",
+      "line": 7369
+    },
+    {
+      "method": "POST",
+      "target": "'/api/recipient/services/versions/:id/decision'",
+      "line": 7377
+    },
+    {
+      "method": "GET",
+      "target": "'/api/admin/audit'",
+      "line": 7391
+    }
+  ],
+  "groups": [
+    {
+      "name": "authentication-and-sessions",
+      "routeCount": 11,
+      "routes": [
+        {
+          "method": "POST",
+          "target": "'/api/auth/register'",
+          "line": 1719
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/register'",
+          "line": 1808
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/login'",
+          "line": 1842
+        },
+        {
+          "method": "POST",
+          "target": "'/api/auth/login'",
+          "line": 1857
+        },
+        {
+          "method": "GET",
+          "target": "'/api/auth/csrf'",
+          "line": 1910
+        },
+        {
+          "method": "GET",
+          "target": "'/api/auth/me'",
+          "line": 1911
+        },
+        {
+          "method": "POST",
+          "target": "['/api/auth/logout','/api/recipient/logout']",
+          "line": 1943
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/login'",
+          "line": 1969
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/logout'",
+          "line": 2003
+        },
+        {
+          "method": "POST",
+          "target": "'/api/auth/forgot-password'",
+          "line": 4377
+        },
+        {
+          "method": "POST",
+          "target": "'/api/auth/reset-password'",
+          "line": 4408
+        }
+      ]
+    },
+    {
+      "name": "customer-and-profile",
+      "routeCount": 59,
+      "routes": [
+        {
+          "method": "GET",
+          "target": "'/api/recipient/documents/:id/file'",
+          "line": 1691
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/credential-corrections'",
+          "line": 1701
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/register'",
+          "line": 1808
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/login'",
+          "line": 1842
+        },
+        {
+          "method": "GET",
+          "target": "'/api/auth/csrf'",
+          "line": 1910
+        },
+        {
+          "method": "GET",
+          "target": "'/api/auth/me'",
+          "line": 1911
+        },
+        {
+          "method": "POST",
+          "target": "['/api/auth/logout','/api/recipient/logout']",
+          "line": 1943
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/me'",
+          "line": 1948
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/academy/enroll'",
+          "line": 2112
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy'",
+          "line": 2125
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy/courses/:slug/learning'",
+          "line": 2162
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/academy/lessons/:lessonId/access'",
+          "line": 2186
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/academy/lessons/:lessonId/complete'",
+          "line": 2201
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy/assignments'",
+          "line": 2224
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy/assignments/:id'",
+          "line": 2246
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/academy/assignments/:id/submissions'",
+          "line": 2263
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy/submissions/files/:fileId'",
+          "line": 2305
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy/resources/:id/download'",
+          "line": 2362
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy/exams'",
+          "line": 2387
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/academy/exams/:id/start'",
+          "line": 2441
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/academy/exam-attempts/:id/answers'",
+          "line": 2495
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/academy/exam-attempts/:id/submit'",
+          "line": 2519
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy/programme-progress'",
+          "line": 4187
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy/certificates'",
+          "line": 4262
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy/certificates/:id/view'",
+          "line": 4274
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/academy/certificates/:id/download'",
+          "line": 4279
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/academy/checkout'",
+          "line": 4287
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/academy/payments/:id/confirm-sandbox'",
+          "line": 4309
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/experience/orders'",
+          "line": 4481
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/experience/orders/:id'",
+          "line": 4506
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/experience/projects'",
+          "line": 4530
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/experience/projects/:id'",
+          "line": 4545
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/experience/messages'",
+          "line": 4562
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/experience/messages/crm/:conversationId'",
+          "line": 4579
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/experience/projects/:id/comments'",
+          "line": 4585
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/finance/refunds'",
+          "line": 6046
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/invoices'",
+          "line": 6057
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/payments'",
+          "line": 6060
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/refunds'",
+          "line": 6063
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/refunds/:id/evidence/:evidenceId'",
+          "line": 6072
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/invoices/:id/pdf'",
+          "line": 6081
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/payroll'",
+          "line": 6540
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/payroll/:id/payslip.pdf'",
+          "line": 6553
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/crm/orders/:id/messages'",
+          "line": 6719
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/crm/orders/:id/messages'",
+          "line": 6724
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/crm/projects/:id/deliveries'",
+          "line": 6876
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/crm/deliveries/:id/decision'",
+          "line": 6885
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/crm/deliveries/:id/file'",
+          "line": 6920
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/crm/dashboard'",
+          "line": 7042
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/crm/orders'",
+          "line": 7066
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/crm/orders'",
+          "line": 7101
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/crm/orders/:id'",
+          "line": 7104
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/crm/orders/:orderId/documents/:documentId'",
+          "line": 7111
+        },
+        {
+          "method": "DELETE",
+          "target": "'/api/recipient/crm/orders/:orderId/documents/:documentId'",
+          "line": 7119
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/crm/orders/:orderId/cancel'",
+          "line": 7128
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/crm/quotations/:id/decision'",
+          "line": 7250
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/crm/quotations/:id'",
+          "line": 7280
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/crm/quotations/:id/pdf'",
+          "line": 7320
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/services/versions/:id/decision'",
+          "line": 7377
+        }
+      ]
+    },
+    {
+      "name": "documents-and-certificates",
+      "routeCount": 2,
+      "routes": [
+        {
+          "method": "GET",
+          "target": "'/api/public/recent'",
+          "line": 1349
+        },
+        {
+          "method": "GET",
+          "target": "'/api/public/profile/:username'",
+          "line": 1495
+        }
+      ]
+    },
+    {
+      "name": "academy",
+      "routeCount": 68,
+      "routes": [
+        {
+          "method": "GET",
+          "target": "'/api/academy/categories'",
+          "line": 2086
+        },
+        {
+          "method": "GET",
+          "target": "'/api/academy/courses'",
+          "line": 2087
+        },
+        {
+          "method": "GET",
+          "target": "'/api/academy/courses/:slug'",
+          "line": 2095
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/submissions/files/:fileId'",
+          "line": 2317
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/lessons/:id/resources'",
+          "line": 2330
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/resources/:id/download'",
+          "line": 2375
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/courses'",
+          "line": 2729
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/courses/:id/readiness'",
+          "line": 2748
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/courses/:id/requirements'",
+          "line": 2754
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/academy/courses/:id/requirements'",
+          "line": 2764
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/enrollments'",
+          "line": 2797
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/enrollments'",
+          "line": 2808
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/enrollments/:id/status'",
+          "line": 2820
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/progress'",
+          "line": 2830
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/courses'",
+          "line": 2854
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/academy/courses/:id'",
+          "line": 2866
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/courses/:id/status'",
+          "line": 2885
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/courses/:id/modules'",
+          "line": 2898
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/courses/:id/modules'",
+          "line": 2911
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/academy/modules/:id'",
+          "line": 2930
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/courses/:id/modules/reorder'",
+          "line": 2953
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/modules/:id/status'",
+          "line": 2971
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/modules/:id/lessons'",
+          "line": 2981
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/modules/:id/lessons'",
+          "line": 2987
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/academy/lessons/:id'",
+          "line": 3010
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/lessons/:id/status'",
+          "line": 3039
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/modules/:moduleId/lessons/reorder'",
+          "line": 3049
+        },
+        {
+          "method": "DELETE",
+          "target": "'/api/admin/academy/lessons/:id'",
+          "line": 3068
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/assignments'",
+          "line": 3084
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/assignments'",
+          "line": 3094
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/submissions'",
+          "line": 3123
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/submissions/:id/grade'",
+          "line": 3140
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/assignments/reports/statistics'",
+          "line": 3163
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/submissions/:id/resubmit'",
+          "line": 3184
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/questions'",
+          "line": 3199
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/questions'",
+          "line": 3248
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/academy/questions/:id'",
+          "line": 3264
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/exams'",
+          "line": 3286
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/exams/:id/preview'",
+          "line": 3297
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/exams'",
+          "line": 3318
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/academy/exams/:id'",
+          "line": 3346
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/academy/exams/:id/questions'",
+          "line": 3370
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/exams/:id/status'",
+          "line": 3408
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/exam-attempts'",
+          "line": 3423
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/exam-attempts/:id/grade'",
+          "line": 3454
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/exams/:id/results/release'",
+          "line": 3511
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/instructors'",
+          "line": 3519
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/instructors'",
+          "line": 3533
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/instructors/:id/courses'",
+          "line": 3546
+        },
+        {
+          "method": "DELETE",
+          "target": "'/api/admin/academy/instructors/:id/courses/:courseId'",
+          "line": 3555
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/attendance/sessions'",
+          "line": 3565
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/attendance/reports'",
+          "line": 3575
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/finance/reports'",
+          "line": 3598
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/attendance/sessions'",
+          "line": 3616
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/attendance/sessions/:id/records'",
+          "line": 3624
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/enrollment-results'",
+          "line": 3967
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/enrollments/:id/result'",
+          "line": 3980
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/certificates/eligibility'",
+          "line": 4022
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/certificates'",
+          "line": 4043
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/programmes'",
+          "line": 4109
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/programmes'",
+          "line": 4128
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/academy/programmes/:id/courses'",
+          "line": 4149
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/programmes/:id/students'",
+          "line": 4169
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/certificates/recalculate'",
+          "line": 4193
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/certificates/:id/view'",
+          "line": 4210
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/academy/certificates/:id/download'",
+          "line": 4216
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/certificates/issue'",
+          "line": 4222
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/academy/certificates/:id/revoke'",
+          "line": 4240
+        }
+      ]
+    },
+    {
+      "name": "organization-and-crm",
+      "routeCount": 63,
+      "routes": [
+        {
+          "method": "GET",
+          "target": "'/api/admin/organization/departments'",
+          "line": 4894
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/organization/positions'",
+          "line": 4906
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/organization/staff'",
+          "line": 4914
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/organization/tasks'",
+          "line": 4924
+        },
+        {
+          "method": "GET",
+          "target": "'/api/organization/approvals'",
+          "line": 4932
+        },
+        {
+          "method": "POST",
+          "target": "'/api/organization/approvals'",
+          "line": 4954
+        },
+        {
+          "method": "POST",
+          "target": "'/api/organization/approvals/:id/documents'",
+          "line": 4970
+        },
+        {
+          "method": "GET",
+          "target": "'/api/organization/approvals/:id/documents/:documentId'",
+          "line": 4989
+        },
+        {
+          "method": "GET",
+          "target": "'/api/organization/approvals/:id/documents'",
+          "line": 5006
+        },
+        {
+          "method": "POST",
+          "target": "'/api/organization/approvals/:id/cancel'",
+          "line": 5019
+        },
+        {
+          "method": "POST",
+          "target": "'/api/organization/approvals/:id/resubmit'",
+          "line": 5028
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/organization/approvals/:id/decision'",
+          "line": 5037
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/organization/approvals/:id/assign'",
+          "line": 5067
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/organization/approvals/:id/history'",
+          "line": 5092
+        },
+        {
+          "method": "GET",
+          "target": "'/api/organization/documents'",
+          "line": 5101
+        },
+        {
+          "method": "GET",
+          "target": "'/api/organization/meetings'",
+          "line": 5109
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/organization/departments'",
+          "line": 5112
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/organization/departments/:id'",
+          "line": 5129
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/organization/positions'",
+          "line": 5144
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/organization/staff'",
+          "line": 5155
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/organization/tasks'",
+          "line": 5179
+        },
+        {
+          "method": "POST",
+          "target": "'/api/organization/leave'",
+          "line": 5199
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/organization/leaves'",
+          "line": 5215
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/organization/leaves/:id/decision'",
+          "line": 5224
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/organization/announcements'",
+          "line": 5238
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/organization/announcements'",
+          "line": 5241
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/organization/meetings'",
+          "line": 5250
+        },
+        {
+          "method": "GET",
+          "target": "'/api/crm/catalogue'",
+          "line": 6578
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/overview'",
+          "line": 6581
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/customers'",
+          "line": 6595
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/catalogue'",
+          "line": 6613
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/categories'",
+          "line": 6619
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/services'",
+          "line": 6627
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/orders'",
+          "line": 6636
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/orders/:id/status'",
+          "line": 6651
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/orders/:id/assign'",
+          "line": 6676
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/orders/:id/project'",
+          "line": 6694
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/orders/:id/messages'",
+          "line": 6733
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/orders/:id/project'",
+          "line": 6742
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/projects/:id/milestones'",
+          "line": 6756
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/crm/milestones/:id'",
+          "line": 6763
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/projects/:id/tasks'",
+          "line": 6774
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/crm/tasks/:id'",
+          "line": 6788
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/crm/projects/:id'",
+          "line": 6803
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/projects/:id/status'",
+          "line": 6813
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/projects/:id/deliveries'",
+          "line": 6827
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/projects/:id/deliveries'",
+          "line": 6867
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/deliveries/:id/file'",
+          "line": 6871
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/orders/:id/notes'",
+          "line": 6929
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/orders/:id/notes'",
+          "line": 6937
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/tasks/:id/status'",
+          "line": 6945
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/messages'",
+          "line": 6951
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/reports'",
+          "line": 6967
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/reports.csv'",
+          "line": 7005
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/orders/:orderId/documents/:documentId'",
+          "line": 7136
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/quotations'",
+          "line": 7143
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/quotations'",
+          "line": 7152
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/crm/quotations/:id'",
+          "line": 7196
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/quotations/:id/publish'",
+          "line": 7222
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/crm/quotations/:id/convert'",
+          "line": 7234
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/quotations/:id'",
+          "line": 7275
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/quotations/:id/history'",
+          "line": 7288
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/crm/quotations/:id/pdf'",
+          "line": 7297
+        }
+      ]
+    },
+    {
+      "name": "finance-and-accounting",
+      "routeCount": 57,
+      "routes": [
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/accounts'",
+          "line": 5328
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/accounts'",
+          "line": 5331
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/finance/accounts/:id'",
+          "line": 5343
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/overview'",
+          "line": 5362
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/invoices'",
+          "line": 5375
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/invoices/:id'",
+          "line": 5382
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/invoices/:id/pdf'",
+          "line": 5388
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/approved-quotations'",
+          "line": 5410
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/payments'",
+          "line": 5420
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/expenses'",
+          "line": 5427
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/budgets'",
+          "line": 5439
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/budgets'",
+          "line": 5473
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/budgets/:id/decision'",
+          "line": 5504
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/budgets/:id/amend'",
+          "line": 5523
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/budgets/:id/history'",
+          "line": 5565
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/periods'",
+          "line": 5575
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/periods'",
+          "line": 5579
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/periods/:id/close'",
+          "line": 5589
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/periods/:id/lock'",
+          "line": 5608
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/journals'",
+          "line": 5615
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/journals'",
+          "line": 5663
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/journals/:id/post'",
+          "line": 5680
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/journals/:id/reverse'",
+          "line": 5695
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/invoices'",
+          "line": 5724
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/invoices/:id/issue'",
+          "line": 5829
+        },
+        {
+          "method": "PUT",
+          "target": "'/api/admin/finance/invoices/:id'",
+          "line": 5853
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/payments'",
+          "line": 5883
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/payments/:id/confirm'",
+          "line": 5906
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/refunds'",
+          "line": 6002
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/refunds'",
+          "line": 6013
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/refunds/:id/history'",
+          "line": 6026
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/refunds/:id/evidence/:evidenceId'",
+          "line": 6039
+        },
+        {
+          "method": "POST",
+          "target": "'/api/recipient/finance/refunds'",
+          "line": 6046
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/invoices'",
+          "line": 6057
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/payments'",
+          "line": 6060
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/refunds'",
+          "line": 6063
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/refunds/:id/evidence/:evidenceId'",
+          "line": 6072
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/invoices/:id/pdf'",
+          "line": 6081
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/refunds/:id/decision'",
+          "line": 6095
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/refunds/:id/process'",
+          "line": 6115
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/expenses'",
+          "line": 6174
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/departments'",
+          "line": 6197
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/expenses/:id/decision'",
+          "line": 6205
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/expenses/:id/pay'",
+          "line": 6249
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/reports/trial-balance'",
+          "line": 6281
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/reports/profit-loss'",
+          "line": 6297
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/reports/ledger/:accountId'",
+          "line": 6313
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/reports/department'",
+          "line": 6327
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/payroll/employees'",
+          "line": 6346
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/payroll/profiles'",
+          "line": 6360
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/payroll'",
+          "line": 6396
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/payroll'",
+          "line": 6412
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/payroll/:id/status'",
+          "line": 6452
+        },
+        {
+          "method": "POST",
+          "target": "'/api/admin/finance/payroll/:id/pay'",
+          "line": 6484
+        },
+        {
+          "method": "GET",
+          "target": "'/api/admin/finance/payroll/:id/payslip.pdf'",
+          "line": 6515
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/payroll'",
+          "line": 6540
+        },
+        {
+          "method": "GET",
+          "target": "'/api/recipient/finance/payroll/:id/payslip.pdf'",
+          "line": 6553
+        }
+      ]
+    },
+    {
+      "name": "registration-and-verification",
+      "routeCount": 0,
+      "routes": []
+    },
+    {
+      "name": "public-and-static",
+      "routeCount": 3,
+      "routes": [
+        {
+          "method": "GET",
+          "target": "'/api/health'",
+          "line": 1300
+        },
+        {
+          "method": "GET",
+          "target": "'/api/public/recent'",
+          "line": 1349
+        },
+        {
+          "method": "GET",
+          "target": "'/api/public/profile/:username'",
+          "line": 1495
+        }
+      ]
+    }
+  ],
+  "directPrepareCallCount": 1070,
+  "directExecCallCount": 140,
+  "directPrepareCallCountRaw": 1070,
+  "directExecCallCountRaw": 140
+}

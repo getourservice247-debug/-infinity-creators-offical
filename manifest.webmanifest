@@ -1,0 +1,18 @@
+{
+  "name": "Infinity Creators",
+  "short_name": "Infinity",
+  "description": "Infinity Creators digital organization ecosystem",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050d1c",
+  "theme_color": "#07182f",
+  "icons": [
+    {
+      "src": "/logo/logo.png",
+      "sizes": "461x461",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

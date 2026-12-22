@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Enrollment | Infinity Creators Academy</title><link rel="stylesheet" href="../../shared/css/global.css">  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body data-site-root="../.."><header data-ic-header></header><main class="ic-content">
+<p class="ic-eyebrow">Course enrollment</p><h1>Enrollment status</h1><p id="enrollmentStatus" class="ic-status" role="status" aria-live="polite">Checking course and account status…</p>
+<form id="academyEnrollmentForm" class="ic-card" hidden>
+  <h2>Enroll in this course</h2>
+  <p>Free published courses can be enrolled through the recipient account.</p>
+  <button class="ic-button primary" type="submit">Enroll Now</button>
+</form>
+<div id="enrollmentActions" class="ic-actions"></div>
+<article class="ic-card"><h2>Existing account access</h2><p>Use the shared account route after the server is running.</p><a class="ic-button primary" href="/account">Open Account</a></article>
+</main><footer data-ic-footer></footer><script src="../../shared/js/common.js"></script>
+<script src="./enrollment.js" defer></script>
+<script type="text/plain" data-inline-disabled>
+(async function(){
+ const slug=new URLSearchParams(location.search).get('course');
+ const status=document.getElementById('enrollmentStatus');
+ const form=document.getElementById('academyEnrollmentForm');
+ if(!slug){status.textContent='Choose a course before enrolling.';return;}
+ try{
+  const courseResponse=await fetch('/api/academy/courses/'+encodeURIComponent(slug));
+  const courseBody=await courseResponse.json();
+  if(!courseResponse.ok)throw new Error(courseBody.error||'Course unavailable');
+  status.textContent=courseBody.course.access_type==='FREE'?'This course is free. Sign in to your account to enroll.':'This course requires separate approval or payment configuration.';
+  if(courseBody.course.access_type==='FREE')form.hidden=false;
+  form.addEventListener('submit',async event=>{
+   event.preventDefault();
+   status.textContent='Checking account and enrolling…';
+   try{
+    const me=await fetch('/api/recipient/me');
+    if(me.status===401){status.textContent='Sign in to your recipient account before enrolling.';return;}
+    const csrfResponse=await fetch('/api/auth/csrf');
+    const csrf=await csrfResponse.json();
+    const response=await fetch('/api/recipient/academy/enroll',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf.csrfToken},body:JSON.stringify({courseSlug:slug})});
+    const body=await response.json();
+    if(!response.ok)throw new Error(body.error||'Enrollment failed');
+    status.textContent='Enrollment successful. Your course is now active.';
+    form.hidden=true;
+   }catch(error){status.textContent=error.message;}
+  });
+ }catch(error){status.textContent=error.message;}
+})();
+</script>  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>

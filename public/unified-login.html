@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Unified Login | Infinity Creators</title><link rel="stylesheet" href="/assets/css/styles.css">  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body>
+<main class="auth-page">
+<form id="unifiedLogin" class="auth-card">
+  <h1>Infinity Creators Login</h1>
+  <label>Username or email<input name="username" required></label>
+  <label>Password<input type="password" name="password" required></label>
+  <label><input type="checkbox" name="rememberMe"> Remember me</label>
+  <button type="submit">Secure Login</button>
+  <p><a href="/forgot-password">Forgot password?</a></p>
+  <p id="loginStatus" class="form-status"></p>
+</form>
+</main>
+<script src="/assets/js/unified-login-page.js" defer></script>
+<script type="text/plain" data-inline-disabled>
+document.getElementById('unifiedLogin').addEventListener('submit',async event=>{
+ event.preventDefault();const status=document.getElementById('loginStatus');
+ try{const r=await fetch('/api/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(event.currentTarget)))});const b=await r.json();if(!r.ok)throw new Error(b.error||'Login failed');location.href=b.redirect||'/dashboard';}catch(error){status.textContent=error.message;}
+});
+</script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body></html>

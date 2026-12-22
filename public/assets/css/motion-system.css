@@ -1,0 +1,263 @@
+:root {
+  --ic-motion-fast: 160ms;
+  --ic-motion-medium: 240ms;
+  --ic-motion-ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+html.ic-motion-ready body {
+  animation: ic-motion-page-in 180ms ease-out both;
+}
+
+@keyframes ic-motion-page-in {
+  from { opacity: .94; }
+  to { opacity: 1; }
+}
+
+a, button, [role="button"], [role="tab"] {
+  transition:
+    color var(--ic-motion-fast) ease,
+    background-color var(--ic-motion-fast) ease,
+    border-color var(--ic-motion-fast) ease,
+    box-shadow var(--ic-motion-fast) ease,
+    transform var(--ic-motion-fast) ease;
+}
+
+input, select, textarea {
+  transition: border-color var(--ic-motion-fast) ease, box-shadow var(--ic-motion-fast) ease;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: #2563eb;
+  transition: transform var(--ic-motion-fast) ease;
+}
+
+input[type="checkbox"]:active,
+input[type="radio"]:active {
+  transform: scale(.94);
+}
+
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline-offset: 2px;
+}
+
+.ic-card,
+.division-card,
+.quick-link,
+.category-card,
+.step-card,
+.stat-card,
+.recent-card,
+.service-card,
+.course-card,
+.profile-card,
+.department-card,
+.verification-card,
+.verification-result,
+.profile-document,
+.enterprise-metric,
+.enterprise-secondary-metrics > article,
+.enterprise-panel,
+.admin-panel,
+.support-ticket-card,
+.service-order-card,
+.portfolio-card,
+.timeline-item,
+.activity-item,
+.ic-grid > article,
+.card-grid > article,
+.steps > article {
+  transition:
+    transform var(--ic-motion-medium) var(--ic-motion-ease),
+    box-shadow var(--ic-motion-medium) var(--ic-motion-ease),
+    border-color var(--ic-motion-fast) ease,
+    background-color var(--ic-motion-fast) ease;
+}
+
+.ic-motion-item {
+  transition:
+    opacity 360ms var(--ic-motion-ease),
+    transform 360ms var(--ic-motion-ease),
+    box-shadow var(--ic-motion-medium) var(--ic-motion-ease),
+    border-color var(--ic-motion-fast) ease,
+    background-color var(--ic-motion-fast) ease;
+  transition-delay: var(--ic-motion-delay, 0ms);
+}
+
+html.ic-motion-ready .ic-motion-item:not(.ic-motion-visible) {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+html.ic-motion-ready .ic-motion-item.ic-motion-visible {
+  opacity: 1;
+  transform: none;
+}
+
+button:not(:disabled):active,
+[role="button"]:active,
+.ic-button:active,
+.button:active,
+.action-button:active {
+  transform: scale(.985);
+}
+
+.main-nav.open,
+.ic-nav.open,
+.dropdown-menu.open,
+[data-menu].open {
+  animation: ic-motion-menu-in 180ms var(--ic-motion-ease) both;
+  transform-origin: top center;
+}
+
+@keyframes ic-motion-menu-in {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.sidebar,
+.ic-nav,
+.main-nav,
+.nav-toggle,
+.ic-menu,
+.page-breadcrumb,
+.search-results,
+.ic-ai-panel,
+.ic-ai-widget-button,
+.ic-ai-message,
+.ic-ai-status,
+.form-status,
+.ic-status,
+.notice,
+.toast,
+.notification,
+.status-badge,
+.badge {
+  transition:
+    opacity var(--ic-motion-fast) ease,
+    transform var(--ic-motion-fast) var(--ic-motion-ease),
+    color var(--ic-motion-fast) ease,
+    background-color var(--ic-motion-fast) ease,
+    border-color var(--ic-motion-fast) ease,
+    box-shadow var(--ic-motion-fast) ease;
+}
+
+.search-results:not([hidden]),
+.ic-ai-message,
+.ic-motion-feedback {
+  animation: ic-motion-feedback-in 200ms var(--ic-motion-ease) both;
+}
+
+@keyframes ic-motion-feedback-in {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+dialog[open] {
+  animation: ic-motion-dialog-in 180ms var(--ic-motion-ease) both;
+}
+
+dialog[open]::backdrop {
+  animation: ic-motion-backdrop-in 180ms ease-out both;
+}
+
+@keyframes ic-motion-dialog-in {
+  from { opacity: 0; transform: translateY(8px) scale(.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes ic-motion-backdrop-in {
+  from { background-color: rgba(3, 14, 32, 0); }
+  to { background-color: rgba(3, 14, 32, .72); }
+}
+
+.learning-progress span,
+.ic-progress span,
+[role="progressbar"] > span,
+.progress-bar {
+  transition: width 420ms var(--ic-motion-ease), background-color var(--ic-motion-fast) ease;
+}
+
+.admin-table tbody tr,
+.document-table tbody tr,
+.enterprise-table tbody tr {
+  transition: background-color var(--ic-motion-fast) ease;
+}
+
+.loading-spinner,
+.ic-loading-spinner {
+  animation: ic-motion-spin 800ms linear infinite;
+}
+
+@keyframes ic-motion-spin {
+  to { transform: rotate(360deg); }
+}
+
+.ic-skeleton {
+  border-radius: 6px;
+  background: linear-gradient(90deg, rgba(125, 145, 174, .1) 25%, rgba(125, 145, 174, .22) 50%, rgba(125, 145, 174, .1) 75%);
+  background-size: 200% 100%;
+  animation: ic-motion-skeleton 1.6s ease-in-out infinite;
+}
+
+@keyframes ic-motion-skeleton {
+  to { background-position: -200% 0; }
+}
+
+img[src="/logo/logo.png"] {
+  max-width: 100%;
+  object-fit: contain !important;
+  object-position: center;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .ic-card:hover,
+  .division-card:hover,
+  .quick-link:hover,
+  .category-card:hover,
+  .step-card:hover,
+  .stat-card:hover,
+  .recent-card:hover,
+  .service-card:hover,
+  .course-card:hover,
+  .profile-card:hover,
+  .department-card:hover,
+  .verification-card:hover,
+  .enterprise-metric:hover,
+  .enterprise-secondary-metrics > article:hover,
+  .enterprise-panel:hover,
+  .admin-panel:hover,
+  .support-ticket-card:hover,
+  .service-order-card:hover,
+  .portfolio-card:hover,
+  .timeline-item:hover,
+  .activity-item:hover,
+  .ic-grid > article:hover,
+  .card-grid > article:hover,
+  .steps > article:hover {
+    transform: translateY(-2px) scale(1.005);
+  }
+
+  html.ic-motion-ready .ic-motion-item.ic-motion-visible:hover {
+    transform: translateY(-2px) scale(1.005);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *, *::before, *::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+
+  html.ic-motion-ready .ic-motion-item,
+  html.ic-motion-ready .ic-motion-item:not(.ic-motion-visible),
+  html.ic-motion-ready .ic-motion-item.ic-motion-visible {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

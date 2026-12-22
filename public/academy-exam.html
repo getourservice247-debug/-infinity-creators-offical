@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Examination | Infinity Creators Academy</title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/motion-system.css">
+  <link rel="icon" type="image/png" sizes="461x461" href="/logo/logo.png">
+</head>
+<body class="learning-body">
+  <main class="learning-shell">
+    <aside class="learning-sidebar">
+      <a class="learning-back" href="/INFINITY-CREATORS/divisions/academy/student-dashboard.html">&larr; Student dashboard</a>
+      <p class="learning-eyebrow">Secure examination</p>
+      <h1 id="examTitle">Loading examination…</h1>
+      <p id="examTimer" class="learning-course-description"></p>
+    </aside>
+    <section class="learning-content">
+      <p id="examStatus" class="learning-status" role="status" aria-live="polite"></p>
+      <article id="examInstructions" class="learning-lesson"></article>
+      <button id="startExam" class="primary" type="button">Start Examination</button>
+      <p id="questionProgress" class="learning-status" aria-live="polite"></p>
+      <nav id="questionNavigator" aria-label="Question navigation" hidden></nav>
+      <div id="examQuestions" class="learning-lesson"></div>
+      <div class="ic-actions" id="examNavigation" hidden>
+        <button id="previousQuestion" type="button">Previous</button>
+        <button id="nextQuestion" type="button">Next</button>
+        <button id="reviewExam" type="button">Review answers</button>
+      </div>
+      <article id="examReview" class="learning-lesson" hidden></article>
+      <div class="ic-actions">
+        <button id="backToQuestions" type="button" hidden>Back to questions</button>
+        <button id="submitExam" class="primary" type="button" hidden>Confirm and submit</button>
+      </div>
+    </section>
+  </main>
+  <script src="/assets/js/academy-exam-page.js" defer></script>
+  <script type="text/plain" data-inline-disabled>
+  (async function(){
+    const id=decodeURIComponent(location.pathname.split('/').pop());
+    let csrf='',attemptId=null,expiresAt=null,timer=null;
+    const status=document.getElementById('examStatus');
+    function escapeHtml(value){return String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'})[char]);}
+    async function api(url,options={}){const response=await fetch(url,options);const body=await response.json();if(!response.ok)throw new Error(body.error||'Unable to complete request');return body;}
+    try{
+      const csrfResponse=await api('/api/auth/csrf');csrf=csrfResponse.csrfToken;
+      const data=await api('/api/recipient/academy/exams');
+      const exam=data.exams.find(item=>item.id===Number(id));
+      if(!exam)throw new Error('Examination not available');
+      document.getElementById('examTitle').textContent=exam.title;
+      document.getElementById('examInstructions').innerHTML=`<p>${escapeHtml(exam.instructions||'Read every question carefully. The server controls the examination deadline.')}</p><p><strong>Duration:</strong> ${exam.duration_minutes} minutes · <strong>Maximum marks:</strong> ${exam.total_marks}</p>`;
+    }catch(error){status.textContent=error.message;}
+    document.getElementById('startExam').addEventListener('click',async()=>{
+      try{
+        const started=await api(`/api/recipient/academy/exams/${encodeURIComponent(id)}/start`,{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf},body:'{}'});
+        attemptId=started.attemptId;expiresAt=new Date(started.expiresAt);
+        document.getElementById('startExam').hidden=true;
+        document.getElementById('submitExam').hidden=false;
+        document.getElementById('examQuestions').innerHTML=started.questions.map((question,index)=>`
+          <section class="admin-panel"><h2>Question ${index+1}</h2><p>${escapeHtml(question.prompt)}</p>
+          ${question.options?.length?question.options.map(option=>`<label><input type="radio" name="q-${question.id}" value="${escapeHtml(option.id)}" data-question="${question.id}" data-answer="${escapeHtml(option.option_text)}"> ${escapeHtml(option.option_text)}</label><br>`).join(''):`<textarea name="q-${question.id}" data-question="${question.id}" rows="5"></textarea>`}
+          </section>`).join('');
+        document.querySelectorAll('[data-question]').forEach(control=>control.addEventListener('change',saveAnswer));
+        document.querySelectorAll('textarea[data-question]').forEach(control=>control.addEventListener('input',saveAnswer));
+        timer=setInterval(updateTimer,1000);updateTimer();
+      }catch(error){status.textContent=error.message;}
+    });
+    async function saveAnswer(event){
+      const control=event.currentTarget;
+      const answer=control.tagName==='TEXTAREA'?control.value:(control.dataset.answer||control.value);
+      try{await api(`/api/recipient/academy/exam-attempts/${attemptId}/answers`,{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf},body:JSON.stringify({questionId:Number(control.dataset.question),answer})})}catch(error){status.textContent=error.message;}
+    }
+    function updateTimer(){
+      if(!expiresAt)return;
+      const remaining=Math.max(0,expiresAt.getTime()-Date.now());
+      const seconds=Math.floor(remaining/1000);
+      document.getElementById('examTimer').textContent=`Time remaining: ${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`;
+      if(remaining===0&&timer){clearInterval(timer);submitExam(true);}
+    }
+    async function submitExam(auto=false){
+      if(!attemptId)return;
+      try{
+        const result=await api(`/api/recipient/academy/exam-attempts/${attemptId}/submit`,{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf},body:'{}'});
+        status.textContent=auto?'The examination was automatically submitted.':'Submission confirmation received.';
+        document.getElementById('submitExam').hidden=true;
+      }catch(error){status.textContent=error.message;}
+    }
+    document.getElementById('submitExam').addEventListener('click',()=>submitExam(false));
+  })();
+  </script>
+  <script src="/assets/js/motion-system.js" defer></script>
+</body>
+</html>
