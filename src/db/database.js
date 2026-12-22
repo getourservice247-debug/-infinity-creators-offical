@@ -1,5 +1,8 @@
 const fs = require('node:fs');
 const path = require('node:path');
+if (process.env.NODE_ENV === 'production') {
+  throw new Error('SQLite is disabled in production; use PostgreSQL');
+}
 const { DatabaseSync } = require('node:sqlite');
 const { projectRoot } = require('../config/env');
 

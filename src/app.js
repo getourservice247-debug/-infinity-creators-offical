@@ -11,15 +11,16 @@ const multer = require('multer');
 const QRCode = require('qrcode');
 const PDFDocument = require('pdfkit');
 
-const sqliteModule = require('./db/database');
-const { initializeDatabase } = sqliteModule;
+const useSqlite = process.env.NODE_ENV !== 'production' && !process.env.DATABASE_URL;
+const sqliteModule = useSqlite ? require('./db/database') : null;
+const initializeDatabase = sqliteModule ? sqliteModule.initializeDatabase : null;
 const { createApplicationDatabase } = require('./db/runtime');
 const { createAcademyDatabase } = require('./academy/database');
 const { pgAll, pgOne, pgRun, pgInsertReturning, pgTransaction } = require('./db/postgres/central-repository');
 const databaseRuntime = createApplicationDatabase({
   nodeEnv: process.env.NODE_ENV,
   databaseUrl: process.env.DATABASE_URL,
-  sqliteDatabase: sqliteModule.db
+  sqliteDatabase: sqliteModule ? sqliteModule.db : null
 });
 const db = databaseRuntime.adapter;
 const databaseMode = databaseRuntime.mode;
@@ -57,8 +58,10 @@ const academyStorageProvider = databaseMode === 'sqlite'
     ? createPrivateStorage({ provider: 's3' })
     : null;
 const privateDirs = ['assignment-uploads', 'academy-resources', 'organization-approvals', 'crm-uploads', 'crm-deliveries', 'support-uploads', 'service-assets', 'certificates'];
-fs.mkdirSync(uploadDir, { recursive: true });
-privateDirs.forEach(name => fs.mkdirSync(path.join(projectRoot, 'data', name), { recursive: true }));
+if (databaseMode === 'sqlite') {
+  fs.mkdirSync(uploadDir, { recursive: true });
+  privateDirs.forEach(name => fs.mkdirSync(path.join(projectRoot, 'data', name), { recursive: true }));
+}
 
 app.disable('x-powered-by');
 app.use(helmet({

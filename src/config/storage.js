@@ -5,7 +5,6 @@ const { projectRoot } = require('./env');
 
 const uploadSetting = process.env.UPLOAD_DIR || './data/uploads';
 const uploadDir = path.isAbsolute(uploadSetting) ? path.resolve(uploadSetting) : path.resolve(projectRoot, uploadSetting);
-fs.mkdirSync(uploadDir, { recursive: true });
 
 function categoryDirectory(category) {
   if (!/^[a-z0-9-]+$/i.test(String(category || ''))) throw new Error('Invalid private storage category');

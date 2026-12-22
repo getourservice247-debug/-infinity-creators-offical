@@ -63,3 +63,5 @@ pnpm-debug.log*
 coverage/
 dist/
 /.netlify-static-build-*/
+/.phase5-test-tmp/
+**/node-compile-cache/
