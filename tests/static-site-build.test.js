@@ -59,16 +59,57 @@ test('static builder rejects sensitive files inside an otherwise served root', a
   await assert.rejects(fs.access(path.join(root, 'dist')));
 });
 
-test('static builder refuses to overwrite an existing output directory', async t => {
+test('static builder replaces existing output with the newly built website', async t => {
+  const root = await createProjectRoot();
+  t.after(() => fs.rm(root, { recursive: true, force: true }));
+  const output = path.join(root, 'dist');
+  await fs.mkdir(output);
+  await fs.writeFile(path.join(output, 'keep.txt'), 'preserve');
+  await fs.writeFile(path.join(output, 'obsolete.html'), 'old content');
+  await fs.writeFile(path.join(root, 'public', 'new-page.html'), '<main>new page</main>');
+
+  const result = await buildStaticSite({ projectRoot: root, outputDir: output });
+
+  assert.equal(result.fileCount, 7);
+  assert.equal(await fs.readFile(path.join(output, 'new-page.html'), 'utf8'), '<main>new page</main>');
+  assert.equal(await fs.readFile(path.join(output, 'index.html'), 'utf8'), '<main>public</main>');
+  await assert.rejects(fs.access(path.join(output, 'keep.txt')));
+  await assert.rejects(fs.access(path.join(output, 'obsolete.html')));
+  const leftovers = (await fs.readdir(root)).filter(name => name.startsWith('.netlify-static-backup-'));
+  assert.deepEqual(leftovers, []);
+});
+
+test('static builder restores existing output when installing the staged replacement fails', async t => {
   const root = await createProjectRoot();
   t.after(() => fs.rm(root, { recursive: true, force: true }));
   const output = path.join(root, 'dist');
   await fs.mkdir(output);
   await fs.writeFile(path.join(output, 'keep.txt'), 'preserve');
 
-  await assert.rejects(
-    buildStaticSite({ projectRoot: root, outputDir: output }),
-    /refusing to overwrite/
-  );
+  const originalRename = fs.rename;
+  let failedReplacement = false;
+  fs.rename = async (source, destination) => {
+    if (!failedReplacement && destination === output && path.basename(source).startsWith('.netlify-static-build-')) {
+      failedReplacement = true;
+      const error = new Error('simulated replacement failure');
+      error.code = 'EIO';
+      throw error;
+    }
+    return originalRename(source, destination);
+  };
+  try {
+    await assert.rejects(
+      buildStaticSite({ projectRoot: root, outputDir: output }),
+      /simulated replacement failure/
+    );
+  } finally {
+    fs.rename = originalRename;
+  }
+
   assert.equal(await fs.readFile(path.join(output, 'keep.txt'), 'utf8'), 'preserve');
+  await assert.rejects(fs.access(path.join(output, 'index.html')));
+  const leftovers = (await fs.readdir(root)).filter(name =>
+    name.startsWith('.netlify-static-build-') || name.startsWith('.netlify-static-backup-')
+  );
+  assert.deepEqual(leftovers, []);
 });

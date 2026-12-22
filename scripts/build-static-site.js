@@ -92,16 +92,29 @@ async function buildStaticSite({
     throw new Error('Static output must be a child directory of the conversion project.');
   }
 
-  const files = await collectFiles(resolvedRoot);
-  try {
-    await fsp.lstat(resolvedOutput);
-    throw new Error(`Static output already exists; refusing to overwrite: ${resolvedOutput}`);
-  } catch (error) {
-    if (error.code !== 'ENOENT') throw error;
+  for (const root of STATIC_ROOTS) {
+    const sourceDirectory = path.resolve(resolvedRoot, root.source);
+    const outputWithinSource = path.relative(sourceDirectory, resolvedOutput);
+    const sourceWithinOutput = path.relative(resolvedOutput, sourceDirectory);
+    if (
+      outputWithinSource === '' ||
+      (!outputWithinSource.startsWith('..') && !path.isAbsolute(outputWithinSource)) ||
+      sourceWithinOutput === '' ||
+      (!sourceWithinOutput.startsWith('..') && !path.isAbsolute(sourceWithinOutput))
+    ) {
+      throw new Error('Static output must not overlap a static source directory.');
+    }
   }
 
-  const stagingDirectory = await fsp.mkdtemp(path.join(resolvedRoot, '.netlify-static-build-'));
+  const files = await collectFiles(resolvedRoot);
+  const outputParent = path.dirname(resolvedOutput);
+  await fsp.mkdir(outputParent, { recursive: true });
+
+  let stagingDirectory;
+  let backupContainer;
+  let backupDirectory;
   try {
+    stagingDirectory = await fsp.mkdtemp(path.join(outputParent, '.netlify-static-build-'));
     for (const file of files) {
       const destinationPath = path.join(stagingDirectory, file.relativeOutputPath);
       const relativeDestination = path.relative(stagingDirectory, destinationPath);
@@ -111,9 +124,52 @@ async function buildStaticSite({
       await fsp.mkdir(path.dirname(destinationPath), { recursive: true });
       await fsp.copyFile(file.sourcePath, destinationPath, fs.constants.COPYFILE_EXCL);
     }
-    await fsp.rename(stagingDirectory, resolvedOutput);
+
+    try {
+      await fsp.lstat(resolvedOutput);
+      backupContainer = await fsp.mkdtemp(path.join(outputParent, '.netlify-static-backup-'));
+      backupDirectory = path.join(backupContainer, path.basename(resolvedOutput));
+      await fsp.rename(resolvedOutput, backupDirectory);
+    } catch (error) {
+      if (error.code !== 'ENOENT') throw error;
+    }
+
+    try {
+      await fsp.rename(stagingDirectory, resolvedOutput);
+      stagingDirectory = null;
+    } catch (replaceError) {
+      if (!backupDirectory) throw replaceError;
+      try {
+        await fsp.rename(backupDirectory, resolvedOutput);
+        backupDirectory = null;
+      } catch (restoreError) {
+        backupContainer = null;
+        throw new AggregateError(
+          [replaceError, restoreError],
+          `Static output replacement failed and the previous output could not be restored; it remains at ${backupDirectory}`
+        );
+      }
+      throw replaceError;
+    }
+
+    if (backupContainer) {
+      await fsp.rm(backupContainer, { recursive: true, force: true });
+      backupContainer = null;
+      backupDirectory = null;
+    }
   } catch (error) {
-    await fsp.rm(stagingDirectory, { recursive: true, force: true });
+    const cleanupPaths = [stagingDirectory, backupContainer].filter(Boolean);
+    const cleanupErrors = [];
+    for (const cleanupPath of cleanupPaths) {
+      try {
+        await fsp.rm(cleanupPath, { recursive: true, force: true });
+      } catch (cleanupError) {
+        cleanupErrors.push(cleanupError);
+      }
+    }
+    if (cleanupErrors.length) {
+      throw new AggregateError([error, ...cleanupErrors], 'Static site build failed and temporary directory cleanup was incomplete.');
+    }
     throw error;
   }
 
