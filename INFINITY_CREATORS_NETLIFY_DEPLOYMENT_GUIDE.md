@@ -1,42 +1,30 @@
-# Infinity Creators — Netlify Deployment Guide
+# Infinity Creators — Static Netlify Deployment Guide
 
-## Prepared configuration
+## Deployment mode
 
-- `netlify.toml` publishes `dist` and defines the Netlify functions directory.
+- Netlify publishes only the generated `dist` directory.
 - Static build command: `npm run build:static`.
-- Live Express entry: `netlify/server/index.js`.
-- Scheduled function: `netlify/functions/scheduled-jobs.js`.
-- Environment placeholders: `.env.example`.
+- Netlify Server startup and Netlify Dev backend startup are not configured.
+- The configured Netlify Functions directory is intentionally empty; backend source remains in `src/` and `netlify/` but is not deployed.
+- Page-route rewrites map existing clean URLs to static HTML files. API URLs are not rewritten to HTML.
 
-## Required production variables
+## Backend-dependent functionality
 
-- `DATABASE_URL`
-- `APP_URL`
-- `ALLOWED_ORIGINS`
-- `SESSION_SECRET`
-- `TRUST_PROXY`
-- `PRIVATE_STORAGE_PROVIDER=s3`
-- `JOBS_SECRET`
-- Private object-storage endpoint, bucket, region and credentials.
+Static page rendering, styling, scripts, images, fonts and other published assets are available from `dist`.
 
-## Scheduled operations
+Without the Express backend, API-driven features are unavailable, including:
 
-Configure an hourly Netlify scheduled invocation or an authorized external scheduler. The application also exposes `/api/internal/jobs/process`; it is secret-protected and must not be publicly callable without the scheduler secret.
+- Login, registration, sessions, password reset and permission checks.
+- Verification lookup, profiles, search and public statistics that require API data.
+- Admin and user dashboards, Academy, appointments, support, CRM, finance and analytics workflows.
+- Uploads, private downloads, PDF/QR generation, and persistent database operations.
+- AI runtime operations and scheduled/background jobs.
 
-## Deployment boundary
+No fake credentials or provider settings are required for this static deployment. Do not configure production secrets for backend services that are not being deployed.
 
-No public deployment was attempted. Deployment remains blocked until isolated PostgreSQL and private-storage verification, production origin approval and Netlify account eligibility are available.
+## Build and verification
 
-## Phase 13
-
-The Netlify Server entry and small CMH server configuration are prepared. Netlify account/Server eligibility and HTTPS origin were not authorized or verified, so no deployment is possible from the local environment alone.
-
-## Phase 14 configuration sequence
-
-1. Configure a server-side `.env` or Netlify environment values; never commit secrets.
-2. Run `npm run config:validate`.
-3. Run isolated real PostgreSQL and storage verifiers only after authorization.
-4. Build and verify static assets.
-5. Confirm Netlify account/Server eligibility and HTTPS origin.
-6. Configure scheduled invocation and backups.
-7. Deploy only after explicit owner authorization.
+1. Run `npm run build:static`.
+2. Verify links with `npm run check:links` and `npm run netlify:check`.
+3. Configure Netlify with the repository and static build settings only.
+4. No public deployment was performed as part of this configuration change.

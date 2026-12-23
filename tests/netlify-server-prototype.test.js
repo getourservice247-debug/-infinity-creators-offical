@@ -20,14 +20,18 @@ test('synthetic Netlify Server prototype exposes no live data and no database', 
   }
 });
 
-test('Netlify build and scheduled-job configuration are prepared', () => {
+test('Netlify configuration deploys static files without starting backend services', () => {
   const root = path.resolve(__dirname, '..');
   const config = fs.readFileSync(path.join(root, 'netlify.toml'), 'utf8');
   assert.match(config, /command\s*=\s*"npm run build:static"/);
   assert.match(config, /publish\s*=\s*"dist"/);
-  assert.match(config, /directory\s*=\s*"netlify\/functions"/);
-  assert.match(config, /\[server\][\s\S]*size\s*=\s*"small"/);
-  assert.match(config, /\[server\][\s\S]*region\s*=\s*"cmh"/);
+  assert.match(config, /directory\s*=\s*"netlify\/static-only-functions"/);
+  assert.doesNotMatch(config, /^\s*\[server\]\s*$/m);
+  assert.doesNotMatch(config, /^\s*\[dev\]\s*$/m);
+  assert.match(config, /from\s*=\s*"\/verify\/\*"\s*\n\s*to\s*=\s*"\/verify\.html"\s*\n\s*status\s*=\s*200/);
+  assert.match(config, /from\s*=\s*"\/dashboard"\s*\n\s*to\s*=\s*"\/unified-dashboard\.html"\s*\n\s*status\s*=\s*200/);
+  assert.match(config, /from\s*=\s*"\/notifications"\s*\n\s*to\s*=\s*"\/customer-experience\.html"\s*\n\s*status\s*=\s*200/);
+  assert.doesNotMatch(config, /from\s*=\s*"\/api(?:\/|\*)/);
   assert.ok(fs.existsSync(path.join(root, 'netlify', 'server', 'index.js')));
   const scheduled = fs.readFileSync(path.join(root, 'netlify', 'functions', 'scheduled-jobs.js'), 'utf8');
   assert.match(scheduled, /exports\.config/);

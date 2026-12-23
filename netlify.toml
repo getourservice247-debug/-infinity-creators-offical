@@ -3,13 +3,199 @@
   publish = "dist"
 
 [functions]
-  directory = "netlify/functions"
+  directory = "netlify/static-only-functions"
 
-[dev]
-  framework = "#custom"
-  command = "npm start"
-  port = 3000
+[[redirects]]
+  from = "/admin"
+  to = "/admin.html"
+  status = 200
 
-[server]
-  region = "cmh"
-  size = "small"
+[[redirects]]
+  from = "/account"
+  to = "/account.html"
+  status = 200
+
+[[redirects]]
+  from = "/verify"
+  to = "/verify.html"
+  status = 200
+
+[[redirects]]
+  from = "/verify/*"
+  to = "/verify.html"
+  status = 200
+
+[[redirects]]
+  from = "/login"
+  to = "/INFINITY-CREATORS/account/login.html"
+  status = 200
+
+[[redirects]]
+  from = "/register"
+  to = "/INFINITY-CREATORS/account/register.html"
+  status = 200
+
+[[redirects]]
+  from = "/forgot-password"
+  to = "/forgot-password.html"
+  status = 200
+
+[[redirects]]
+  from = "/reset-password"
+  to = "/reset-password.html"
+  status = 200
+
+[[redirects]]
+  from = "/profile"
+  to = "/profile.html"
+  status = 200
+
+[[redirects]]
+  from = "/members"
+  to = "/members-directory.html"
+  status = 200
+
+[[redirects]]
+  from = "/profiles"
+  to = "/profiles.html"
+  status = 200
+
+[[redirects]]
+  from = "/profiles/*"
+  to = "/profiles.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin/profiles"
+  to = "/admin-profiles.html"
+  status = 200
+
+[[redirects]]
+  from = "/referrals"
+  to = "/referrals.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin/referrals"
+  to = "/admin-referrals.html"
+  status = 200
+
+[[redirects]]
+  from = "/offers"
+  to = "/offers.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin/promotions"
+  to = "/admin-promotions.html"
+  status = 200
+
+[[redirects]]
+  from = "/appointments"
+  to = "/appointments.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin/appointments"
+  to = "/admin-appointments.html"
+  status = 200
+
+[[redirects]]
+  from = "/notifications"
+  to = "/customer-experience.html"
+  status = 200
+
+[[redirects]]
+  from = "/my-orders"
+  to = "/customer-experience.html"
+  status = 200
+
+[[redirects]]
+  from = "/orders/*"
+  to = "/customer-experience.html"
+  status = 200
+
+[[redirects]]
+  from = "/my-projects"
+  to = "/customer-experience.html"
+  status = 200
+
+[[redirects]]
+  from = "/projects/*"
+  to = "/customer-experience.html"
+  status = 200
+
+[[redirects]]
+  from = "/messages"
+  to = "/customer-experience.html"
+  status = 200
+
+[[redirects]]
+  from = "/workspace"
+  to = "/workspace.html"
+  status = 200
+
+[[redirects]]
+  from = "/workspace/projects/*"
+  to = "/workspace.html"
+  status = 200
+
+[[redirects]]
+  from = "/help"
+  to = "/help.html"
+  status = 200
+
+[[redirects]]
+  from = "/support"
+  to = "/support.html"
+  status = 200
+
+[[redirects]]
+  from = "/my-wallet"
+  to = "/my-wallet.html"
+  status = 200
+
+[[redirects]]
+  from = "/documents"
+  to = "/documents.html"
+  status = 200
+
+[[redirects]]
+  from = "/ai-assistant"
+  to = "/ai-assistant.html"
+  status = 200
+
+[[redirects]]
+  from = "/services"
+  to = "/services.html"
+  status = 200
+
+[[redirects]]
+  from = "/service-order"
+  to = "/crm-new-order.html"
+  status = 200
+
+[[redirects]]
+  from = "/portfolio"
+  to = "/creative-portfolio.html"
+  status = 200
+
+[[redirects]]
+  from = "/dashboard"
+  to = "/unified-dashboard.html"
+  status = 200
+
+[[redirects]]
+  from = "/academy/learn/*"
+  to = "/academy-learn.html"
+  status = 200
+
+[[redirects]]
+  from = "/academy/assignments/*"
+  to = "/academy-assignment.html"
+  status = 200
+
+[[redirects]]
+  from = "/academy/exams/*"
+  to = "/academy-exam.html"
+  status = 200
