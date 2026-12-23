@@ -12,7 +12,8 @@ async function createProjectRoot() {
     fs.mkdir(path.join(root, 'INFINITY-CREATORS', 'divisions', 'registration'), { recursive: true }),
     fs.mkdir(path.join(root, 'logo'), { recursive: true }),
     fs.mkdir(path.join(root, 'REGISTRATION'), { recursive: true }),
-    fs.mkdir(path.join(root, 'data'), { recursive: true })
+    fs.mkdir(path.join(root, 'data'), { recursive: true }),
+    fs.mkdir(path.join(root, 'netlify', 'server'), { recursive: true })
   ]);
   await Promise.all([
     fs.writeFile(path.join(root, 'public', 'index.html'), '<main>public</main>'),
@@ -22,6 +23,7 @@ async function createProjectRoot() {
     fs.writeFile(path.join(root, 'logo', 'logo.png'), 'logo'),
     fs.writeFile(path.join(root, 'REGISTRATION', 'legacy.html'), '<main>legacy</main>'),
     fs.writeFile(path.join(root, 'data', 'private.db'), 'not a real database'),
+    fs.writeFile(path.join(root, 'netlify', 'server', 'index.js'), 'module.exports = {};'),
     fs.writeFile(path.join(root, 'sw.js'), 'self.skipWaiting();'),
     fs.writeFile(path.join(root, 'manifest.webmanifest'), '{"name":"test"}'),
     fs.writeFile(path.join(root, 'src.js'), 'must not publish')
@@ -43,6 +45,7 @@ test('static builder publishes only active frontend roots and required root asse
   assert.equal(await fs.readFile(path.join(output, 'sw.js'), 'utf8'), 'self.skipWaiting();');
   await assert.rejects(fs.access(path.join(output, 'REGISTRATION')));
   await assert.rejects(fs.access(path.join(output, 'data')));
+  await assert.rejects(fs.access(path.join(output, 'netlify')));
   await assert.rejects(fs.access(path.join(output, 'INFINITY-CREATORS', 'README.md')));
   await assert.rejects(fs.access(path.join(output, 'src.js')));
 });

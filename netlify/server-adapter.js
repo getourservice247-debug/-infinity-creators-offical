@@ -16,9 +16,9 @@ function createPrototypeApp() {
 }
 
 function createNetlifyServerApp() {
-  const { validateProductionConfiguration } = require('../../src/config/env');
+  const { validateProductionConfiguration } = require('../src/config/env');
   validateProductionConfiguration();
-  return require('../../src/app');
+  return require('../src/app');
 }
 
 const app = process.env.NODE_ENV === 'production'

@@ -2,7 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const { createPrototypeApp } = require('../netlify/server/index');
+const { createPrototypeApp } = require('../netlify/server-adapter');
 
 test('synthetic Netlify Server prototype exposes no live data and no database', async () => {
   const app = createPrototypeApp();
@@ -32,7 +32,13 @@ test('Netlify configuration deploys static files without starting backend servic
   assert.match(config, /from\s*=\s*"\/dashboard"\s*\n\s*to\s*=\s*"\/unified-dashboard\.html"\s*\n\s*status\s*=\s*200/);
   assert.match(config, /from\s*=\s*"\/notifications"\s*\n\s*to\s*=\s*"\/customer-experience\.html"\s*\n\s*status\s*=\s*200/);
   assert.doesNotMatch(config, /from\s*=\s*"\/api(?:\/|\*)/);
-  assert.ok(fs.existsSync(path.join(root, 'netlify', 'server', 'index.js')));
+  const serverDirectory = path.join(root, 'netlify', 'server');
+  for (const entryName of ['index.ts', 'index.mts', 'index.js', 'index.mjs']) {
+    assert.equal(fs.existsSync(path.join(serverDirectory, entryName)), false, `${entryName} must not activate Netlify Server`);
+  }
+  assert.ok(fs.existsSync(path.join(root, 'netlify', 'server-adapter.js')));
+  assert.ok(fs.existsSync(path.join(root, 'src', 'server.js')));
+  assert.ok(fs.existsSync(path.join(root, 'src', 'app.js')));
   const scheduled = fs.readFileSync(path.join(root, 'netlify', 'functions', 'scheduled-jobs.js'), 'utf8');
   assert.match(scheduled, /exports\.config/);
   assert.match(scheduled, /schedule:\s*"@hourly"/);
